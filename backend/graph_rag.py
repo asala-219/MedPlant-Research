@@ -27,6 +27,7 @@ from enum import Enum
 from pathlib import Path
 from typing import Optional
 
+from data_loader import CANONICAL as CONDITION_KEYWORD_MAP
 from graph import load_graph, DB_PATH
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -139,6 +140,93 @@ STOPWORDS = {
     "some", "all", "most", "many", "much", "more", "also",
 }
 
+# Arabic function words and question scaffolding (stored normalised).
+ARABIC_STOPWORDS_RAW = {
+    "ما", "ماذا", "ما هي", "ما هو", "هي", "هو", "التي", "الذي", "في", "من",
+    "على", "عن", "الى", "إلى", "مع", "او", "أو", "و", "هل", "كيف", "لماذا",
+    "نبات", "نباتات", "النبات", "النباتات", "المستخدمة", "المستخدم",
+    "تستخدم", "يستخدم", "تستعمل", "يستعمل", "لعلاج", "علاج", "تعالج", "يعالج",
+    "استخدامات", "استخدام", "فوائد", "عمان", "العمانية", "العماني",
+    "تحتوي", "يحتوي", "على", "التقليدي", "التقليدية", "الطب",
+    # Generic words shared by many condition names ("أمراض العين", "أمراض الكبد").
+    "أمراض", "الأمراض", "مرض", "اضطرابات", "الاضطرابات",
+}
+
+_AR_DIACRITICS = re.compile(r"[\u064B-\u0652\u0670\u0640]")
+_AR_PUNCT = re.compile(r"[\u060C\u061B\u061F\u066A-\u066D]")
+_AR_CHAR = re.compile(r"[\u0621-\u064A]")
+
+
+def normalize_text(text: str) -> str:
+    """Lowercase Latin text and normalise Arabic spelling variants.
+
+    Strips tashkeel/tatweel and unifies alef, yaa and taa marbuta forms so
+    "الحمّى" and "الحمى" match, and drops Arabic punctuation (، ؛ ؟).
+    """
+    text = _AR_DIACRITICS.sub("", text.lower())
+    text = _AR_PUNCT.sub(" ", text)
+    text = re.sub("[أإآٱ]", "ا", text)
+    return text.replace("ى", "ي").replace("ة", "ه")
+
+
+ARABIC_STOPWORDS = {normalize_text(w) for w in ARABIC_STOPWORDS_RAW}
+
+
+def _arabic_key_pattern(key: str) -> re.Pattern:
+    """Match an Arabic index key as whole words, allowing attached prefixes.
+
+    Arabic glues و/ف/ب/ك/ل onto the next word (and ل + ال becomes لل), so a
+    plain substring test either misses "للربو" or matches short keys inside
+    unrelated words.
+    """
+    if key.startswith("ال"):
+        body = rf"(?:[وفبك]?ال|[وف]?لل){re.escape(key[2:])}"
+    else:
+        # Names stored without the article still match "ال"/"لل" forms (لبان → اللبان).
+        body = rf"(?:[وفبك]?ال|[وف]?لل|[وفبلك])?{re.escape(key)}"
+    return re.compile(rf"(?:^|\s){body}(?=\s|$)")
+
+
+# Words shared by many condition labels ("Skin disorders", "Ear infections").
+# Indexed on their own they link every such condition to the query.
+GENERIC_CONDITION_WORDS = {
+    "disorder", "disorders", "disease", "diseases", "infection", "infections",
+    "ailment", "ailments", "relief", "general", "healing", "uses",
+}
+
+# Everyday wording users type for a condition, beyond the extraction keywords
+# in data_loader.CANONICAL (which are also used as aliases).
+LAY_CONDITION_ALIASES = {
+    "Diabetes": ["blood sugar", "sugar level"],
+    "Hypertension": ["high blood pressure"],
+    "Stomach ailments": ["stomach", "tummy", "belly", "abdominal pain"],
+    "Digestive disorders": ["digest", "bloating", "flatulence", "colic"],
+    "Constipation": ["constipated", "bowel movement"],
+    "Cough / Expectorant": ["cough", "phlegm", "sore throat"],
+    "Respiratory disorders": ["breathing", "bronchitis", "chest congestion", "lungs"],
+    "Toothache": ["teeth", "tooth"],
+    "Oral / Dental": ["mouth ulcer", "mouth sore", "dental"],
+    "Skin disorders": ["skin", "rash", "itch", "eczema", "dermat"],
+    "Rheumatism / Arthritis": ["joint pain", "joints", "rheumatic"],
+    "Kidney disorders": ["kidney stone", "renal"],
+    "Urinary disorders": ["urine", "urination", "bladder"],
+    "Menstrual disorders": ["period pain", "menstrual cramps"],
+    "Bites & Stings": ["bite", "bites", "sting", "stings", "venom", "poison"],
+    "Parasitic infections": ["worm", "parasite", "parasites"],
+    "Nausea / Vomiting": ["vomit", "nauseous", "sickness"],
+    "Dizziness / Vertigo": ["dizzy", "vertigo"],
+    "Headache": ["migraine"],
+    "Inflammation": ["inflamed"],
+    "Edema / Swelling": ["swollen", "puffiness"],
+    "Bleeding / Hemorrhage": ["bleed", "blood loss"],
+    "Bone / Fracture": ["broken bone", "fractures"],
+    "Fever": ["temperature", "feverish"],
+    "Wound healing": ["cuts", "injury", "injuries"],
+    "Eye disorders": ["eyes", "eyesight"],
+    "Liver diseases": ["hepatic"],
+    "Ear infections": ["ears"],
+}
+
 # Edge weights for graph traversal (lower = more relevant)
 EDGE_WEIGHTS = {
     "TREATS": 1.0,
@@ -199,25 +287,59 @@ class QueryAnalyzer:
         self._graph = graph
         self._node_map: dict[str, dict] = {n["id"]: n for n in graph["nodes"]}
         self._entity_index: dict[str, list[dict]] = defaultdict(list)
+        self._arabic_patterns: dict[str, re.Pattern] = {}
+        self._latin_patterns: dict[str, re.Pattern] = {}
+        # alias key -> node ids it names exactly (synonyms count as exact).
+        self._alias_nodes: dict[str, set[str]] = defaultdict(set)
         self._build_entity_index()
 
     def _build_entity_index(self):
-        """Build a token → node index for fast entity linking."""
+        """Build a token → node index for fast entity linking.
+
+        English labels, Arabic labels (conditions, families) and local names
+        in both scripts are all indexed, normalised with ``normalize_text``.
+        """
         for node in self._graph["nodes"]:
-            label = node["label"].lower().strip()
-            # Index full label
-            self._entity_index[label].append(node)
-            # Index individual words for partial matching
-            for word in label.split():
-                w = word.strip("(),-;:.'\"")
-                if len(w) > 2:
-                    self._entity_index[w].append(node)
+            for label in (node["label"], node.get("label_ar")):
+                if not label:
+                    continue
+                label = normalize_text(label).strip()
+                # Index full label
+                self._entity_index[label].append(node)
+                # Index individual words for partial matching
+                for word in label.split():
+                    w = word.strip("(),-;:.'\"/&")
+                    if (len(w) > 2 and w not in ARABIC_STOPWORDS
+                            and w not in GENERIC_CONDITION_WORDS):
+                        self._entity_index[w].append(node)
+            # Synonyms for conditions: extraction keywords + everyday wording
+            if node["type"] == "Condition":
+                aliases = [kw for kw, c in CONDITION_KEYWORD_MAP.items() if c == node["label"]]
+                aliases += LAY_CONDITION_ALIASES.get(node["label"], [])
+                for alias in aliases:
+                    key = normalize_text(alias)
+                    if node not in self._entity_index[key]:
+                        self._entity_index[key].append(node)
+                    self._alias_nodes[key].add(node["id"])
             # Index local names for plants
-            if node.get("local_name"):
-                for ln in node["local_name"].split(","):
-                    ln = ln.strip().lower()
+            for names in (node.get("local_name"), node.get("local_name_ar")):
+                if not names:
+                    continue
+                for ln in re.split(r"[,،]", names):
+                    ln = normalize_text(ln).strip()
                     if ln:
                         self._entity_index[ln].append(node)
+        for key in self._entity_index:
+            if _AR_CHAR.search(key):
+                self._arabic_patterns[key] = _arabic_key_pattern(key)
+            else:
+                # Match from a word start so "liver" is not found in "deliver";
+                # the end stays open for plurals and inflections.
+                self._latin_patterns[key] = re.compile(r"(?<![a-z])" + re.escape(key))
+
+    def _key_in_query(self, key: str, q_norm: str) -> bool:
+        pattern = self._arabic_patterns.get(key) or self._latin_patterns.get(key)
+        return bool(pattern.search(q_norm)) if pattern else key in q_norm
 
     def analyze(self, query: str) -> QueryAnalysis:
         lang = self._detect_language(query)
@@ -262,8 +384,12 @@ class QueryAnalyzer:
         return max(scores, key=lambda k: scores[k])
 
     def _extract_keywords(self, query: str) -> list[str]:
-        tokens = re.findall(r"[a-zA-Z؀-ۿ]+", query.lower())
-        singles = [t for t in tokens if len(t) > 2 and t not in STOPWORDS]
+        tokens = re.findall(r"[a-z\u0621-\u064A]+", normalize_text(query))
+        singles = [
+            t for t in tokens
+            if len(t) > 2 and t not in STOPWORDS and t not in ARABIC_STOPWORDS
+            and t not in GENERIC_CONDITION_WORDS
+        ]
         # Bigrams (for multi-word entity names)
         bigrams = [f"{tokens[i]} {tokens[i + 1]}" for i in range(len(tokens) - 1)]
         # Trigrams (for three-word names like "wound healing plants")
@@ -274,28 +400,38 @@ class QueryAnalyzer:
         return list(dict.fromkeys(trigrams + bigrams + singles))
 
     def _link_entities(self, query: str, keywords: list[str]) -> list[LinkedEntity]:
-        q_lower = query.lower()
+        q_lower = normalize_text(query)
         entities: list[LinkedEntity] = []
         seen_node_ids: set[str] = set()
 
-        # Pass 1 — exact substring match against full labels
+        # Pass 1 — exact substring match against full labels.
+        # A node can match several keys (e.g. "cleome" and "cleome gynandra");
+        # keep its best match so a generic word cannot mask the full name.
+        best: dict[str, LinkedEntity] = {}
         for label, nodes in self._entity_index.items():
-            if len(label) > 2 and label in q_lower:
+            if len(label) > 2 and self._key_in_query(label, q_lower):
                 for node in nodes:
-                    if node["id"] not in seen_node_ids:
-                        seen_node_ids.add(node["id"])
-                        score = min(1.0, len(label) / max(len(q_lower), 1))
-                        # Boost exact matches on full node label
-                        if label == node["label"].lower():
-                            score = max(score, 0.9)
-                        entities.append(LinkedEntity(
+                    score = min(1.0, len(label) / max(len(q_lower), 1))
+                    full_labels = {
+                        normalize_text(node[k]) for k in ("label", "label_ar") if node.get(k)
+                    }
+                    if node["id"] in self._alias_nodes.get(label, ()):
+                        full_labels.add(label)
+                    # Boost exact matches on full node label (or a synonym)
+                    if label in full_labels:
+                        score = max(score, 0.9)
+                    current = best.get(node["id"])
+                    if current is None or score > current.match_score:
+                        best[node["id"]] = LinkedEntity(
                             node_id=node["id"],
                             node_type=node["type"],
                             label=node["label"],
                             match_score=score,
-                            match_method="exact" if label == node["label"].lower() else "substring",
+                            match_method="exact" if label in full_labels else "substring",
                             query_span=label,
-                        ))
+                        )
+        entities.extend(best.values())
+        seen_node_ids.update(best)
 
         # Pass 2 — fuzzy match for unresolved keywords
         if len(entities) < 3:
@@ -405,6 +541,11 @@ class GraphRetriever:
                 db_id=node.get("db_id"),
                 score=entity.match_score,
                 strategies=["entity_match"],
+                # A plant named in the query is its own best path (weight 0).
+                # Without this it earns no path score and its 1-hop
+                # neighbours outrank it.
+                paths=[GraphPath(nodes=[entity.node_id], edges=[], total_weight=0.0)]
+                if node["type"] == "Plant" else [],
             ))
             # Add 1-hop neighbors
             for neighbor_id, etype, direction in self._adj.get(entity.node_id, []):
@@ -441,8 +582,9 @@ class GraphRetriever:
             cur.execute(
                 "SELECT id, scientific_name FROM plants "
                 "WHERE LOWER(scientific_name) LIKE ? OR LOWER(local_name) LIKE ? "
-                "OR LOWER(traditional_use) LIKE ? LIMIT 10",
-                (q, q, q),
+                "OR LOWER(traditional_use) LIKE ? OR local_name_ar LIKE ? "
+                "OR traditional_use_ar LIKE ? LIMIT 10",
+                (q, q, q, q, q),
             )
             for row in cur.fetchall():
                 if row["id"] not in seen:
@@ -464,8 +606,8 @@ class GraphRetriever:
                 "SELECT DISTINCT p.id, p.scientific_name FROM plants p "
                 "JOIN plant_conditions pc ON pc.plant_id = p.id "
                 "JOIN conditions c ON c.id = pc.condition_id "
-                "WHERE LOWER(c.name) LIKE ? LIMIT 15",
-                (q,),
+                "WHERE LOWER(c.name) LIKE ? OR c.name_ar LIKE ? LIMIT 15",
+                (q, q),
             )
             for row in cur.fetchall():
                 if row["id"] not in seen:

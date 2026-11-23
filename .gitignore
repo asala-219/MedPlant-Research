@@ -21,3 +21,6 @@ backend/knowledge_graph.json
 # Uploaded plant images (keep directory via .gitkeep)
 backend/uploads/plants/*
 !backend/uploads/plants/.gitkeep
+
+# Local evaluation run output
+backend/eval/results/
