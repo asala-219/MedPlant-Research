@@ -1,0 +1,4210 @@
+[
+  {
+    "id": "condition_label-001",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for acne / pimples?",
+    "gold_plants": [
+      "Ecbolium viride",
+      "Eugenia caryophyllus"
+    ],
+    "target": "Acne / Pimples"
+  },
+  {
+    "id": "condition_synonym-001",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used for pimples?",
+    "gold_plants": [
+      "Ecbolium viride",
+      "Eugenia caryophyllus"
+    ],
+    "target": "Acne / Pimples"
+  },
+  {
+    "id": "condition_ar-001",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج حبّ الشباب / البثور؟",
+    "gold_plants": [
+      "Ecbolium viride",
+      "Eugenia caryophyllus"
+    ],
+    "target": "Acne / Pimples"
+  },
+  {
+    "id": "condition_label-002",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for allergy?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Fagonia schweinfurthii",
+      "Gomphocarpus fruticosus",
+      "Pergularia tomentosa"
+    ],
+    "target": "Allergy"
+  },
+  {
+    "id": "condition_synonym-002",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants help with allergies?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Fagonia schweinfurthii",
+      "Gomphocarpus fruticosus",
+      "Pergularia tomentosa"
+    ],
+    "target": "Allergy"
+  },
+  {
+    "id": "condition_ar-002",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الحساسية؟",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Fagonia schweinfurthii",
+      "Gomphocarpus fruticosus",
+      "Pergularia tomentosa"
+    ],
+    "target": "Allergy"
+  },
+  {
+    "id": "condition_label-003",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for antimicrobial?",
+    "gold_plants": [
+      "Celosia argentea",
+      "Myrtus communis",
+      "Tagetes erecta",
+      "Teucrium mascatense"
+    ],
+    "target": "Antimicrobial"
+  },
+  {
+    "id": "condition_synonym-003",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants have antibacterial or antifungal uses?",
+    "gold_plants": [
+      "Celosia argentea",
+      "Myrtus communis",
+      "Tagetes erecta",
+      "Teucrium mascatense"
+    ],
+    "target": "Antimicrobial"
+  },
+  {
+    "id": "condition_ar-003",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج مضاد للميكروبات؟",
+    "gold_plants": [
+      "Celosia argentea",
+      "Myrtus communis",
+      "Tagetes erecta",
+      "Teucrium mascatense"
+    ],
+    "target": "Antimicrobial"
+  },
+  {
+    "id": "condition_label-004",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for appetite disorders?",
+    "gold_plants": [
+      "Amaranthus viridis",
+      "Cuminum cyminum"
+    ],
+    "target": "Appetite disorders"
+  },
+  {
+    "id": "condition_ar-004",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج اضطرابات الشهية؟",
+    "gold_plants": [
+      "Amaranthus viridis",
+      "Cuminum cyminum"
+    ],
+    "target": "Appetite disorders"
+  },
+  {
+    "id": "condition_label-005",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for asthma?",
+    "gold_plants": [
+      "Acalypha indica",
+      "Boswellia sacra",
+      "Calotropis procera",
+      "Capparis decidua",
+      "Crotalaria aegyptiaca",
+      "Datura innoxia",
+      "Datura metel",
+      "Dipterygium glaucum",
+      "Euphorbia hirta",
+      "Lepidium sativum",
+      "Phyla nodiflora",
+      "Tephrosia purpurea"
+    ],
+    "target": "Asthma"
+  },
+  {
+    "id": "condition_ar-005",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الربو؟",
+    "gold_plants": [
+      "Acalypha indica",
+      "Boswellia sacra",
+      "Calotropis procera",
+      "Capparis decidua",
+      "Crotalaria aegyptiaca",
+      "Datura innoxia",
+      "Datura metel",
+      "Dipterygium glaucum",
+      "Euphorbia hirta",
+      "Lepidium sativum",
+      "Phyla nodiflora",
+      "Tephrosia purpurea"
+    ],
+    "target": "Asthma"
+  },
+  {
+    "id": "condition_label-006",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for bites & stings?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Argemone mexicana",
+      "Aristolochia bracteolata",
+      "Citrullus colocynthis",
+      "Eclipta prostrata",
+      "Euryops arabicus",
+      "Heliotropium bacciferum",
+      "Myrtus communis",
+      "Ocimum basilicum",
+      "Polycarpaea repens",
+      "Portulaca grandiflora",
+      "Rumex vesicarius",
+      "Vernonia cinerea"
+    ],
+    "target": "Bites & Stings"
+  },
+  {
+    "id": "condition_synonym-004",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used for scorpion stings or snake bites?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Argemone mexicana",
+      "Aristolochia bracteolata",
+      "Citrullus colocynthis",
+      "Eclipta prostrata",
+      "Euryops arabicus",
+      "Heliotropium bacciferum",
+      "Myrtus communis",
+      "Ocimum basilicum",
+      "Polycarpaea repens",
+      "Portulaca grandiflora",
+      "Rumex vesicarius",
+      "Vernonia cinerea"
+    ],
+    "target": "Bites & Stings"
+  },
+  {
+    "id": "condition_lay-001",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "What is applied to a snakebite?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Argemone mexicana",
+      "Aristolochia bracteolata",
+      "Citrullus colocynthis",
+      "Eclipta prostrata",
+      "Euryops arabicus",
+      "Heliotropium bacciferum",
+      "Myrtus communis",
+      "Ocimum basilicum",
+      "Polycarpaea repens",
+      "Portulaca grandiflora",
+      "Rumex vesicarius",
+      "Vernonia cinerea"
+    ],
+    "target": "Bites & Stings"
+  },
+  {
+    "id": "condition_ar-006",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج اللدغات واللسعات؟",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Argemone mexicana",
+      "Aristolochia bracteolata",
+      "Citrullus colocynthis",
+      "Eclipta prostrata",
+      "Euryops arabicus",
+      "Heliotropium bacciferum",
+      "Myrtus communis",
+      "Ocimum basilicum",
+      "Polycarpaea repens",
+      "Portulaca grandiflora",
+      "Rumex vesicarius",
+      "Vernonia cinerea"
+    ],
+    "target": "Bites & Stings"
+  },
+  {
+    "id": "condition_label-007",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for bleeding / hemorrhage?",
+    "gold_plants": [
+      "Aerva javanica",
+      "Convolvulus arvensis",
+      "Launaea intubace"
+    ],
+    "target": "Bleeding / Hemorrhage"
+  },
+  {
+    "id": "condition_synonym-005",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants stop bleeding?",
+    "gold_plants": [
+      "Aerva javanica",
+      "Convolvulus arvensis",
+      "Launaea intubace"
+    ],
+    "target": "Bleeding / Hemorrhage"
+  },
+  {
+    "id": "condition_lay-002",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants stop a nosebleed?",
+    "gold_plants": [
+      "Aerva javanica",
+      "Convolvulus arvensis",
+      "Launaea intubace"
+    ],
+    "target": "Bleeding / Hemorrhage"
+  },
+  {
+    "id": "condition_ar-007",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج النزيف؟",
+    "gold_plants": [
+      "Aerva javanica",
+      "Convolvulus arvensis",
+      "Launaea intubace"
+    ],
+    "target": "Bleeding / Hemorrhage"
+  },
+  {
+    "id": "condition_label-008",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for bone / fracture?",
+    "gold_plants": [
+      "Commiphora wightii",
+      "Dodonaea viscosa",
+      "Lepidium sativum",
+      "Moringa peregrina",
+      "Prosopis cineraria",
+      "Solanum incanum"
+    ],
+    "target": "Bone / Fracture"
+  },
+  {
+    "id": "condition_synonym-006",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used for broken bones?",
+    "gold_plants": [
+      "Commiphora wightii",
+      "Dodonaea viscosa",
+      "Lepidium sativum",
+      "Moringa peregrina",
+      "Prosopis cineraria",
+      "Solanum incanum"
+    ],
+    "target": "Bone / Fracture"
+  },
+  {
+    "id": "condition_ar-008",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج العظام والكسور؟",
+    "gold_plants": [
+      "Commiphora wightii",
+      "Dodonaea viscosa",
+      "Lepidium sativum",
+      "Moringa peregrina",
+      "Prosopis cineraria",
+      "Solanum incanum"
+    ],
+    "target": "Bone / Fracture"
+  },
+  {
+    "id": "condition_label-009",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for cancer?",
+    "gold_plants": [
+      "Nerium oleander",
+      "Tephrosia purpurea"
+    ],
+    "target": "Cancer"
+  },
+  {
+    "id": "condition_ar-009",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج السرطان؟",
+    "gold_plants": [
+      "Nerium oleander",
+      "Tephrosia purpurea"
+    ],
+    "target": "Cancer"
+  },
+  {
+    "id": "condition_label-010",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for constipation?",
+    "gold_plants": [
+      "Acalypha indica",
+      "Alhagi graecorum",
+      "Amaranthus viridis",
+      "Asphodelus tenuifolius",
+      "Cassia acutifolia",
+      "Cissus quadrangularis",
+      "Cocculus pendulus",
+      "Cucumis prophetarum",
+      "Fagonia indica",
+      "Fumaria parviflora",
+      "Ipomoea pes-caprae",
+      "Maerua crassifolia",
+      "Mesembryanthemum nodiflorum",
+      "Portulaca oleracea",
+      "Reichardia tingitana",
+      "Rhazya stricta",
+      "Senna holosericea",
+      "Senna italica",
+      "Sideroxylon mascatense",
+      "Sonchus oleraceus",
+      "Ziziphus jujuba"
+    ],
+    "target": "Constipation"
+  },
+  {
+    "id": "condition_synonym-007",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used as a laxative?",
+    "gold_plants": [
+      "Acalypha indica",
+      "Alhagi graecorum",
+      "Amaranthus viridis",
+      "Asphodelus tenuifolius",
+      "Cassia acutifolia",
+      "Cissus quadrangularis",
+      "Cocculus pendulus",
+      "Cucumis prophetarum",
+      "Fagonia indica",
+      "Fumaria parviflora",
+      "Ipomoea pes-caprae",
+      "Maerua crassifolia",
+      "Mesembryanthemum nodiflorum",
+      "Portulaca oleracea",
+      "Reichardia tingitana",
+      "Rhazya stricta",
+      "Senna holosericea",
+      "Senna italica",
+      "Sideroxylon mascatense",
+      "Sonchus oleraceus",
+      "Ziziphus jujuba"
+    ],
+    "target": "Constipation"
+  },
+  {
+    "id": "condition_lay-003",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "What helps when you are constipated?",
+    "gold_plants": [
+      "Acalypha indica",
+      "Alhagi graecorum",
+      "Amaranthus viridis",
+      "Asphodelus tenuifolius",
+      "Cassia acutifolia",
+      "Cissus quadrangularis",
+      "Cocculus pendulus",
+      "Cucumis prophetarum",
+      "Fagonia indica",
+      "Fumaria parviflora",
+      "Ipomoea pes-caprae",
+      "Maerua crassifolia",
+      "Mesembryanthemum nodiflorum",
+      "Portulaca oleracea",
+      "Reichardia tingitana",
+      "Rhazya stricta",
+      "Senna holosericea",
+      "Senna italica",
+      "Sideroxylon mascatense",
+      "Sonchus oleraceus",
+      "Ziziphus jujuba"
+    ],
+    "target": "Constipation"
+  },
+  {
+    "id": "condition_ar-010",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الإمساك؟",
+    "gold_plants": [
+      "Acalypha indica",
+      "Alhagi graecorum",
+      "Amaranthus viridis",
+      "Asphodelus tenuifolius",
+      "Cassia acutifolia",
+      "Cissus quadrangularis",
+      "Cocculus pendulus",
+      "Cucumis prophetarum",
+      "Fagonia indica",
+      "Fumaria parviflora",
+      "Ipomoea pes-caprae",
+      "Maerua crassifolia",
+      "Mesembryanthemum nodiflorum",
+      "Portulaca oleracea",
+      "Reichardia tingitana",
+      "Rhazya stricta",
+      "Senna holosericea",
+      "Senna italica",
+      "Sideroxylon mascatense",
+      "Sonchus oleraceus",
+      "Ziziphus jujuba"
+    ],
+    "target": "Constipation"
+  },
+  {
+    "id": "condition_label-011",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for cough / expectorant?",
+    "gold_plants": [
+      "Acalypha indica",
+      "Amaranthus viridis",
+      "Cressa cretica",
+      "Dipterygium glaucum"
+    ],
+    "target": "Cough / Expectorant"
+  },
+  {
+    "id": "condition_synonym-008",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used as an expectorant for cough?",
+    "gold_plants": [
+      "Acalypha indica",
+      "Amaranthus viridis",
+      "Cressa cretica",
+      "Dipterygium glaucum"
+    ],
+    "target": "Cough / Expectorant"
+  },
+  {
+    "id": "condition_lay-004",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants calm a persistent cough?",
+    "gold_plants": [
+      "Acalypha indica",
+      "Amaranthus viridis",
+      "Cressa cretica",
+      "Dipterygium glaucum"
+    ],
+    "target": "Cough / Expectorant"
+  },
+  {
+    "id": "condition_ar-011",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج السعال / طارد للبلغم؟",
+    "gold_plants": [
+      "Acalypha indica",
+      "Amaranthus viridis",
+      "Cressa cretica",
+      "Dipterygium glaucum"
+    ],
+    "target": "Cough / Expectorant"
+  },
+  {
+    "id": "condition_label-012",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for diabetes?",
+    "gold_plants": [
+      "Acacia nilotica",
+      "Aloe dhofarensis",
+      "Anastatica hierochuntica",
+      "Capparis spinosa",
+      "Citrullus colocynthis",
+      "Haloxylon salicornicum",
+      "Rhazya stricta",
+      "Teucrium polium",
+      "Ziziphus jujuba"
+    ],
+    "target": "Diabetes"
+  },
+  {
+    "id": "condition_synonym-009",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "What plants are used for diabetic patients?",
+    "gold_plants": [
+      "Acacia nilotica",
+      "Aloe dhofarensis",
+      "Anastatica hierochuntica",
+      "Capparis spinosa",
+      "Citrullus colocynthis",
+      "Haloxylon salicornicum",
+      "Rhazya stricta",
+      "Teucrium polium",
+      "Ziziphus jujuba"
+    ],
+    "target": "Diabetes"
+  },
+  {
+    "id": "condition_lay-005",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Are there plants that help control blood sugar?",
+    "gold_plants": [
+      "Acacia nilotica",
+      "Aloe dhofarensis",
+      "Anastatica hierochuntica",
+      "Capparis spinosa",
+      "Citrullus colocynthis",
+      "Haloxylon salicornicum",
+      "Rhazya stricta",
+      "Teucrium polium",
+      "Ziziphus jujuba"
+    ],
+    "target": "Diabetes"
+  },
+  {
+    "id": "condition_ar-012",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج السكري؟",
+    "gold_plants": [
+      "Acacia nilotica",
+      "Aloe dhofarensis",
+      "Anastatica hierochuntica",
+      "Capparis spinosa",
+      "Citrullus colocynthis",
+      "Haloxylon salicornicum",
+      "Rhazya stricta",
+      "Teucrium polium",
+      "Ziziphus jujuba"
+    ],
+    "target": "Diabetes"
+  },
+  {
+    "id": "condition_label-013",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for diarrhea?",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Calotropis procera",
+      "Carica papaya",
+      "Cistanche tubulosa",
+      "Cordia myxa",
+      "Glinus lotoides",
+      "Jasminum grandiflorum",
+      "Limonium axillare",
+      "Ocimum forsskaolii",
+      "Plantago major",
+      "Salvia aegyptiaca"
+    ],
+    "target": "Diarrhea"
+  },
+  {
+    "id": "condition_synonym-010",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants treat dysentery?",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Calotropis procera",
+      "Carica papaya",
+      "Cistanche tubulosa",
+      "Cordia myxa",
+      "Glinus lotoides",
+      "Jasminum grandiflorum",
+      "Limonium axillare",
+      "Ocimum forsskaolii",
+      "Plantago major",
+      "Salvia aegyptiaca"
+    ],
+    "target": "Diarrhea"
+  },
+  {
+    "id": "condition_ar-013",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الإسهال؟",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Calotropis procera",
+      "Carica papaya",
+      "Cistanche tubulosa",
+      "Cordia myxa",
+      "Glinus lotoides",
+      "Jasminum grandiflorum",
+      "Limonium axillare",
+      "Ocimum forsskaolii",
+      "Plantago major",
+      "Salvia aegyptiaca"
+    ],
+    "target": "Diarrhea"
+  },
+  {
+    "id": "condition_label-014",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for digestive disorders?",
+    "gold_plants": [
+      "Artemisia herba-alba",
+      "Boswellia sacra",
+      "Caralluma penicillata",
+      "Digera muricata",
+      "Juniperus excelsa",
+      "Ochradenus arabicus"
+    ],
+    "target": "Digestive disorders"
+  },
+  {
+    "id": "condition_synonym-011",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants help with indigestion?",
+    "gold_plants": [
+      "Artemisia herba-alba",
+      "Boswellia sacra",
+      "Caralluma penicillata",
+      "Digera muricata",
+      "Juniperus excelsa",
+      "Ochradenus arabicus"
+    ],
+    "target": "Digestive disorders"
+  },
+  {
+    "id": "condition_lay-006",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants relieve bloating after meals?",
+    "gold_plants": [
+      "Artemisia herba-alba",
+      "Boswellia sacra",
+      "Caralluma penicillata",
+      "Digera muricata",
+      "Juniperus excelsa",
+      "Ochradenus arabicus"
+    ],
+    "target": "Digestive disorders"
+  },
+  {
+    "id": "condition_ar-014",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج اضطرابات الهضم؟",
+    "gold_plants": [
+      "Artemisia herba-alba",
+      "Boswellia sacra",
+      "Caralluma penicillata",
+      "Digera muricata",
+      "Juniperus excelsa",
+      "Ochradenus arabicus"
+    ],
+    "target": "Digestive disorders"
+  },
+  {
+    "id": "condition_label-015",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for diuretic uses?",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Aerva javanica",
+      "Alhagi graecorum",
+      "Amaranthus viridis",
+      "Asphodelus tenuifolius",
+      "Boswellia sacra",
+      "Cyperus rotundus",
+      "Juniperus excelsa",
+      "Leptadenia pyrotechnica",
+      "Lycium shawii",
+      "Sonchus oleraceus",
+      "Tribulus terrestris",
+      "Vernonia cinerea"
+    ],
+    "target": "Diuretic uses"
+  },
+  {
+    "id": "condition_synonym-012",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used as a diuretic?",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Aerva javanica",
+      "Alhagi graecorum",
+      "Amaranthus viridis",
+      "Asphodelus tenuifolius",
+      "Boswellia sacra",
+      "Cyperus rotundus",
+      "Juniperus excelsa",
+      "Leptadenia pyrotechnica",
+      "Lycium shawii",
+      "Sonchus oleraceus",
+      "Tribulus terrestris",
+      "Vernonia cinerea"
+    ],
+    "target": "Diuretic uses"
+  },
+  {
+    "id": "condition_ar-015",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج مدرّ للبول؟",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Aerva javanica",
+      "Alhagi graecorum",
+      "Amaranthus viridis",
+      "Asphodelus tenuifolius",
+      "Boswellia sacra",
+      "Cyperus rotundus",
+      "Juniperus excelsa",
+      "Leptadenia pyrotechnica",
+      "Lycium shawii",
+      "Sonchus oleraceus",
+      "Tribulus terrestris",
+      "Vernonia cinerea"
+    ],
+    "target": "Diuretic uses"
+  },
+  {
+    "id": "condition_label-016",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for dizziness / vertigo?",
+    "gold_plants": [
+      "Plocama aucheri",
+      "Seidlitzia rosmarinus"
+    ],
+    "target": "Dizziness / Vertigo"
+  },
+  {
+    "id": "condition_ar-016",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الدوخة / الدوار؟",
+    "gold_plants": [
+      "Plocama aucheri",
+      "Seidlitzia rosmarinus"
+    ],
+    "target": "Dizziness / Vertigo"
+  },
+  {
+    "id": "condition_label-017",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for ear infections?",
+    "gold_plants": [
+      "Capparis cartilaginea",
+      "Citrus aurantifolia",
+      "Ecbolium viride",
+      "Euphorbia larica",
+      "Physorrhynchus chamaerapistrum",
+      "Solanum incanum",
+      "Tephrosia apollinea"
+    ],
+    "target": "Ear infections"
+  },
+  {
+    "id": "condition_synonym-013",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants treat earache?",
+    "gold_plants": [
+      "Capparis cartilaginea",
+      "Citrus aurantifolia",
+      "Ecbolium viride",
+      "Euphorbia larica",
+      "Physorrhynchus chamaerapistrum",
+      "Solanum incanum",
+      "Tephrosia apollinea"
+    ],
+    "target": "Ear infections"
+  },
+  {
+    "id": "condition_ar-017",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج التهابات الأذن؟",
+    "gold_plants": [
+      "Capparis cartilaginea",
+      "Citrus aurantifolia",
+      "Ecbolium viride",
+      "Euphorbia larica",
+      "Physorrhynchus chamaerapistrum",
+      "Solanum incanum",
+      "Tephrosia apollinea"
+    ],
+    "target": "Ear infections"
+  },
+  {
+    "id": "condition_label-018",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for edema / swelling?",
+    "gold_plants": [
+      "Capparis cartilaginea",
+      "Commiphora gileadensis",
+      "Gomphocarpus fruticosus",
+      "Melilotus indicus",
+      "Moringa peregrina",
+      "Salvadora persica",
+      "Solanum nigrum",
+      "Tetraena simplex",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Edema / Swelling"
+  },
+  {
+    "id": "condition_synonym-014",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants reduce swelling?",
+    "gold_plants": [
+      "Capparis cartilaginea",
+      "Commiphora gileadensis",
+      "Gomphocarpus fruticosus",
+      "Melilotus indicus",
+      "Moringa peregrina",
+      "Salvadora persica",
+      "Solanum nigrum",
+      "Tetraena simplex",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Edema / Swelling"
+  },
+  {
+    "id": "condition_lay-007",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants reduce swollen legs?",
+    "gold_plants": [
+      "Capparis cartilaginea",
+      "Commiphora gileadensis",
+      "Gomphocarpus fruticosus",
+      "Melilotus indicus",
+      "Moringa peregrina",
+      "Salvadora persica",
+      "Solanum nigrum",
+      "Tetraena simplex",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Edema / Swelling"
+  },
+  {
+    "id": "condition_ar-018",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الوذمة / التورّم؟",
+    "gold_plants": [
+      "Capparis cartilaginea",
+      "Commiphora gileadensis",
+      "Gomphocarpus fruticosus",
+      "Melilotus indicus",
+      "Moringa peregrina",
+      "Salvadora persica",
+      "Solanum nigrum",
+      "Tetraena simplex",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Edema / Swelling"
+  },
+  {
+    "id": "condition_label-019",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for eye disorders?",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Andrachne aspera",
+      "Cadaba farinosa",
+      "Carthamus tinctorius",
+      "Cocculus pendulus",
+      "Ephedra foliata",
+      "Heliotropium longiflorum",
+      "Lycium shawii",
+      "Morus nigra",
+      "Ocimum basilicum",
+      "Pentatropis nivalis",
+      "Reichardia tingitana",
+      "Rhazya stricta",
+      "Ricinus communis",
+      "Rosa damascena",
+      "Solanum incanum",
+      "Suaeda aegyptiaca",
+      "Tetraena simplex"
+    ],
+    "target": "Eye disorders"
+  },
+  {
+    "id": "condition_synonym-015",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used for eye problems?",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Andrachne aspera",
+      "Cadaba farinosa",
+      "Carthamus tinctorius",
+      "Cocculus pendulus",
+      "Ephedra foliata",
+      "Heliotropium longiflorum",
+      "Lycium shawii",
+      "Morus nigra",
+      "Ocimum basilicum",
+      "Pentatropis nivalis",
+      "Reichardia tingitana",
+      "Rhazya stricta",
+      "Ricinus communis",
+      "Rosa damascena",
+      "Solanum incanum",
+      "Suaeda aegyptiaca",
+      "Tetraena simplex"
+    ],
+    "target": "Eye disorders"
+  },
+  {
+    "id": "condition_lay-008",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants are used for sore eyes?",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Andrachne aspera",
+      "Cadaba farinosa",
+      "Carthamus tinctorius",
+      "Cocculus pendulus",
+      "Ephedra foliata",
+      "Heliotropium longiflorum",
+      "Lycium shawii",
+      "Morus nigra",
+      "Ocimum basilicum",
+      "Pentatropis nivalis",
+      "Reichardia tingitana",
+      "Rhazya stricta",
+      "Ricinus communis",
+      "Rosa damascena",
+      "Solanum incanum",
+      "Suaeda aegyptiaca",
+      "Tetraena simplex"
+    ],
+    "target": "Eye disorders"
+  },
+  {
+    "id": "condition_ar-019",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج أمراض العين؟",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Andrachne aspera",
+      "Cadaba farinosa",
+      "Carthamus tinctorius",
+      "Cocculus pendulus",
+      "Ephedra foliata",
+      "Heliotropium longiflorum",
+      "Lycium shawii",
+      "Morus nigra",
+      "Ocimum basilicum",
+      "Pentatropis nivalis",
+      "Reichardia tingitana",
+      "Rhazya stricta",
+      "Ricinus communis",
+      "Rosa damascena",
+      "Solanum incanum",
+      "Suaeda aegyptiaca",
+      "Tetraena simplex"
+    ],
+    "target": "Eye disorders"
+  },
+  {
+    "id": "condition_label-020",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for fever?",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Acacia gerrardii",
+      "Allium sativum",
+      "Aloe dhofarensis",
+      "Anastatica hierochuntica",
+      "Arnebia hispidissima",
+      "Cichorium intybus",
+      "Citrus aurantifolia",
+      "Commiphora gileadensis",
+      "Dodonaea angustifolia",
+      "Fagonia indica",
+      "Lantana camara",
+      "Lawsonia inermis",
+      "Malva parviflora",
+      "Morus nigra",
+      "Phyla nodiflora",
+      "Plantago major",
+      "Rhazya stricta",
+      "Ruta chalepensis",
+      "Sisymbrium irio",
+      "Tagetes erecta",
+      "Teucrium stocksianum",
+      "Verbena officinalis",
+      "Vernonia cinerea"
+    ],
+    "target": "Fever"
+  },
+  {
+    "id": "condition_synonym-016",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used to bring down a febrile illness?",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Acacia gerrardii",
+      "Allium sativum",
+      "Aloe dhofarensis",
+      "Anastatica hierochuntica",
+      "Arnebia hispidissima",
+      "Cichorium intybus",
+      "Citrus aurantifolia",
+      "Commiphora gileadensis",
+      "Dodonaea angustifolia",
+      "Fagonia indica",
+      "Lantana camara",
+      "Lawsonia inermis",
+      "Malva parviflora",
+      "Morus nigra",
+      "Phyla nodiflora",
+      "Plantago major",
+      "Rhazya stricta",
+      "Ruta chalepensis",
+      "Sisymbrium irio",
+      "Tagetes erecta",
+      "Teucrium stocksianum",
+      "Verbena officinalis",
+      "Vernonia cinerea"
+    ],
+    "target": "Fever"
+  },
+  {
+    "id": "condition_lay-009",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants reduce a high temperature?",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Acacia gerrardii",
+      "Allium sativum",
+      "Aloe dhofarensis",
+      "Anastatica hierochuntica",
+      "Arnebia hispidissima",
+      "Cichorium intybus",
+      "Citrus aurantifolia",
+      "Commiphora gileadensis",
+      "Dodonaea angustifolia",
+      "Fagonia indica",
+      "Lantana camara",
+      "Lawsonia inermis",
+      "Malva parviflora",
+      "Morus nigra",
+      "Phyla nodiflora",
+      "Plantago major",
+      "Rhazya stricta",
+      "Ruta chalepensis",
+      "Sisymbrium irio",
+      "Tagetes erecta",
+      "Teucrium stocksianum",
+      "Verbena officinalis",
+      "Vernonia cinerea"
+    ],
+    "target": "Fever"
+  },
+  {
+    "id": "condition_ar-020",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الحمّى؟",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Acacia gerrardii",
+      "Allium sativum",
+      "Aloe dhofarensis",
+      "Anastatica hierochuntica",
+      "Arnebia hispidissima",
+      "Cichorium intybus",
+      "Citrus aurantifolia",
+      "Commiphora gileadensis",
+      "Dodonaea angustifolia",
+      "Fagonia indica",
+      "Lantana camara",
+      "Lawsonia inermis",
+      "Malva parviflora",
+      "Morus nigra",
+      "Phyla nodiflora",
+      "Plantago major",
+      "Rhazya stricta",
+      "Ruta chalepensis",
+      "Sisymbrium irio",
+      "Tagetes erecta",
+      "Teucrium stocksianum",
+      "Verbena officinalis",
+      "Vernonia cinerea"
+    ],
+    "target": "Fever"
+  },
+  {
+    "id": "condition_label-021",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for general tonic?",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Caralluma flava",
+      "Lawsonia inermis",
+      "Lycium shawii",
+      "Phoenix dactylifera",
+      "Physalis minima",
+      "Pteropyrum scoparium",
+      "Rosa damascena",
+      "Sideroxylon mascatense",
+      "Sonchus oleraceus",
+      "Teucrium mascatense",
+      "Tribulus terrestris"
+    ],
+    "target": "General tonic"
+  },
+  {
+    "id": "condition_synonym-017",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are taken as a tonic?",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Caralluma flava",
+      "Lawsonia inermis",
+      "Lycium shawii",
+      "Phoenix dactylifera",
+      "Physalis minima",
+      "Pteropyrum scoparium",
+      "Rosa damascena",
+      "Sideroxylon mascatense",
+      "Sonchus oleraceus",
+      "Teucrium mascatense",
+      "Tribulus terrestris"
+    ],
+    "target": "General tonic"
+  },
+  {
+    "id": "condition_ar-021",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج مقوٍّ عام؟",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Caralluma flava",
+      "Lawsonia inermis",
+      "Lycium shawii",
+      "Phoenix dactylifera",
+      "Physalis minima",
+      "Pteropyrum scoparium",
+      "Rosa damascena",
+      "Sideroxylon mascatense",
+      "Sonchus oleraceus",
+      "Teucrium mascatense",
+      "Tribulus terrestris"
+    ],
+    "target": "General tonic"
+  },
+  {
+    "id": "condition_label-022",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for headache?",
+    "gold_plants": [
+      "Acridocarpus orientalis",
+      "Aloe dhofarensis",
+      "Capparis cartilaginea",
+      "Cichorium intybus",
+      "Cleome brachycarpa",
+      "Datura innoxia",
+      "Lantana camara",
+      "Malva parviflora",
+      "Morus nigra"
+    ],
+    "target": "Headache"
+  },
+  {
+    "id": "condition_lay-010",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants are used for migraines?",
+    "gold_plants": [
+      "Acridocarpus orientalis",
+      "Aloe dhofarensis",
+      "Capparis cartilaginea",
+      "Cichorium intybus",
+      "Cleome brachycarpa",
+      "Datura innoxia",
+      "Lantana camara",
+      "Malva parviflora",
+      "Morus nigra"
+    ],
+    "target": "Headache"
+  },
+  {
+    "id": "condition_ar-022",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الصداع؟",
+    "gold_plants": [
+      "Acridocarpus orientalis",
+      "Aloe dhofarensis",
+      "Capparis cartilaginea",
+      "Cichorium intybus",
+      "Cleome brachycarpa",
+      "Datura innoxia",
+      "Lantana camara",
+      "Malva parviflora",
+      "Morus nigra"
+    ],
+    "target": "Headache"
+  },
+  {
+    "id": "condition_label-023",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for hemorrhoids?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Cissus quadrangularis",
+      "Salvia aegyptiaca",
+      "Solanum incanum"
+    ],
+    "target": "Hemorrhoids"
+  },
+  {
+    "id": "condition_synonym-018",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used for piles?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Cissus quadrangularis",
+      "Salvia aegyptiaca",
+      "Solanum incanum"
+    ],
+    "target": "Hemorrhoids"
+  },
+  {
+    "id": "condition_ar-023",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج البواسير؟",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Cissus quadrangularis",
+      "Salvia aegyptiaca",
+      "Solanum incanum"
+    ],
+    "target": "Hemorrhoids"
+  },
+  {
+    "id": "condition_label-024",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for hypertension?",
+    "gold_plants": [
+      "Caralluma arabica",
+      "Olea europaea",
+      "Tephrosia apollinea"
+    ],
+    "target": "Hypertension"
+  },
+  {
+    "id": "condition_synonym-019",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants lower blood pressure?",
+    "gold_plants": [
+      "Caralluma arabica",
+      "Olea europaea",
+      "Tephrosia apollinea"
+    ],
+    "target": "Hypertension"
+  },
+  {
+    "id": "condition_lay-011",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which herbs are good for high blood pressure?",
+    "gold_plants": [
+      "Caralluma arabica",
+      "Olea europaea",
+      "Tephrosia apollinea"
+    ],
+    "target": "Hypertension"
+  },
+  {
+    "id": "condition_ar-024",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج ارتفاع ضغط الدم؟",
+    "gold_plants": [
+      "Caralluma arabica",
+      "Olea europaea",
+      "Tephrosia apollinea"
+    ],
+    "target": "Hypertension"
+  },
+  {
+    "id": "condition_label-025",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for inflammation?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Andrachne aspera",
+      "Cadaba heterotricha",
+      "Calligonum comosum",
+      "Capparis decidua",
+      "Caralluma penicillata",
+      "Celosia argentea",
+      "Cleome brachycarpa",
+      "Commiphora myrrha",
+      "Commiphora wightii",
+      "Digera muricata",
+      "Fagonia schweinfurthii",
+      "Heliotropium kotschyi",
+      "Indigofera oblongifolia",
+      "Lawsonia inermis",
+      "Lycium shawii",
+      "Reichardia tingitana",
+      "Ricinus communis",
+      "Teucrium stocksianum"
+    ],
+    "target": "Inflammation"
+  },
+  {
+    "id": "condition_synonym-020",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants have anti-inflammatory uses?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Andrachne aspera",
+      "Cadaba heterotricha",
+      "Calligonum comosum",
+      "Capparis decidua",
+      "Caralluma penicillata",
+      "Celosia argentea",
+      "Cleome brachycarpa",
+      "Commiphora myrrha",
+      "Commiphora wightii",
+      "Digera muricata",
+      "Fagonia schweinfurthii",
+      "Heliotropium kotschyi",
+      "Indigofera oblongifolia",
+      "Lawsonia inermis",
+      "Lycium shawii",
+      "Reichardia tingitana",
+      "Ricinus communis",
+      "Teucrium stocksianum"
+    ],
+    "target": "Inflammation"
+  },
+  {
+    "id": "condition_ar-025",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الالتهاب؟",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Andrachne aspera",
+      "Cadaba heterotricha",
+      "Calligonum comosum",
+      "Capparis decidua",
+      "Caralluma penicillata",
+      "Celosia argentea",
+      "Cleome brachycarpa",
+      "Commiphora myrrha",
+      "Commiphora wightii",
+      "Digera muricata",
+      "Fagonia schweinfurthii",
+      "Heliotropium kotschyi",
+      "Indigofera oblongifolia",
+      "Lawsonia inermis",
+      "Lycium shawii",
+      "Reichardia tingitana",
+      "Ricinus communis",
+      "Teucrium stocksianum"
+    ],
+    "target": "Inflammation"
+  },
+  {
+    "id": "condition_label-026",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for kidney disorders?",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Capparis cartilaginea",
+      "Lavandula dhofarensis",
+      "Portulaca oleracea"
+    ],
+    "target": "Kidney disorders"
+  },
+  {
+    "id": "condition_lay-012",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants are used for kidney stones?",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Capparis cartilaginea",
+      "Lavandula dhofarensis",
+      "Portulaca oleracea"
+    ],
+    "target": "Kidney disorders"
+  },
+  {
+    "id": "condition_ar-026",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج أمراض الكلى؟",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Capparis cartilaginea",
+      "Lavandula dhofarensis",
+      "Portulaca oleracea"
+    ],
+    "target": "Kidney disorders"
+  },
+  {
+    "id": "condition_label-027",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for liver diseases?",
+    "gold_plants": [
+      "Alhagi graecorum",
+      "Anabasis setifera",
+      "Caralluma arabica",
+      "Cichorium intybus",
+      "Cistanche tubulosa",
+      "Cornulaca monacantha",
+      "Cucumis prophetarum",
+      "Teucrium polium"
+    ],
+    "target": "Liver diseases"
+  },
+  {
+    "id": "condition_synonym-021",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used for jaundice?",
+    "gold_plants": [
+      "Alhagi graecorum",
+      "Anabasis setifera",
+      "Caralluma arabica",
+      "Cichorium intybus",
+      "Cistanche tubulosa",
+      "Cornulaca monacantha",
+      "Cucumis prophetarum",
+      "Teucrium polium"
+    ],
+    "target": "Liver diseases"
+  },
+  {
+    "id": "condition_ar-027",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج أمراض الكبد؟",
+    "gold_plants": [
+      "Alhagi graecorum",
+      "Anabasis setifera",
+      "Caralluma arabica",
+      "Cichorium intybus",
+      "Cistanche tubulosa",
+      "Cornulaca monacantha",
+      "Cucumis prophetarum",
+      "Teucrium polium"
+    ],
+    "target": "Liver diseases"
+  },
+  {
+    "id": "condition_label-028",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for menstrual disorders?",
+    "gold_plants": [
+      "Capparis spinosa"
+    ],
+    "target": "Menstrual disorders"
+  },
+  {
+    "id": "condition_ar-028",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج اضطرابات الدورة الشهرية؟",
+    "gold_plants": [
+      "Capparis spinosa"
+    ],
+    "target": "Menstrual disorders"
+  },
+  {
+    "id": "condition_label-029",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for nausea / vomiting?",
+    "gold_plants": [
+      "Seidlitzia rosmarinus"
+    ],
+    "target": "Nausea / Vomiting"
+  },
+  {
+    "id": "condition_synonym-022",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants stop vomiting?",
+    "gold_plants": [
+      "Seidlitzia rosmarinus"
+    ],
+    "target": "Nausea / Vomiting"
+  },
+  {
+    "id": "condition_lay-013",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "What stops someone from throwing up?",
+    "gold_plants": [
+      "Seidlitzia rosmarinus"
+    ],
+    "target": "Nausea / Vomiting"
+  },
+  {
+    "id": "condition_ar-029",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الغثيان / القيء؟",
+    "gold_plants": [
+      "Seidlitzia rosmarinus"
+    ],
+    "target": "Nausea / Vomiting"
+  },
+  {
+    "id": "condition_label-030",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for oral / dental?",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Cyperus rotundus",
+      "Olea europaea",
+      "Seidlitzia rosmarinus",
+      "Suaeda aegyptiaca"
+    ],
+    "target": "Oral / Dental"
+  },
+  {
+    "id": "condition_synonym-023",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used for gum infections?",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Cyperus rotundus",
+      "Olea europaea",
+      "Seidlitzia rosmarinus",
+      "Suaeda aegyptiaca"
+    ],
+    "target": "Oral / Dental"
+  },
+  {
+    "id": "condition_ar-030",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الفم والأسنان؟",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Cyperus rotundus",
+      "Olea europaea",
+      "Seidlitzia rosmarinus",
+      "Suaeda aegyptiaca"
+    ],
+    "target": "Oral / Dental"
+  },
+  {
+    "id": "condition_label-031",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for pain relief?",
+    "gold_plants": [
+      "Acridocarpus orientalis",
+      "Alhagi graecorum",
+      "Aloe dhofarensis",
+      "Argemone mexicana",
+      "Artemisia herba-alba",
+      "Capparis spinosa",
+      "Chenopodium murale",
+      "Cinnamomum zeylanicum",
+      "Citrus aurantifolia",
+      "Cleome gynandra",
+      "Commiphora gileadensis",
+      "Cordia myxa",
+      "Cucumis prophetarum",
+      "Datura innoxia",
+      "Euryops arabicus",
+      "Glinus lotoides",
+      "Haplophyllum tuberculatum",
+      "Indigofera oblongifolia",
+      "Jasminum grandiflorum",
+      "Melilotus albus",
+      "Moringa peregrina",
+      "Pluchea arabica",
+      "Prosopis cineraria",
+      "Pulicaria glutinosa",
+      "Stellaria media",
+      "Tagetes erecta",
+      "Teucrium stocksianum",
+      "Zataria multiflora",
+      "Ziziphus spina-christi"
+    ],
+    "target": "Pain relief"
+  },
+  {
+    "id": "condition_synonym-024",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used as an analgesic?",
+    "gold_plants": [
+      "Acridocarpus orientalis",
+      "Alhagi graecorum",
+      "Aloe dhofarensis",
+      "Argemone mexicana",
+      "Artemisia herba-alba",
+      "Capparis spinosa",
+      "Chenopodium murale",
+      "Cinnamomum zeylanicum",
+      "Citrus aurantifolia",
+      "Cleome gynandra",
+      "Commiphora gileadensis",
+      "Cordia myxa",
+      "Cucumis prophetarum",
+      "Datura innoxia",
+      "Euryops arabicus",
+      "Glinus lotoides",
+      "Haplophyllum tuberculatum",
+      "Indigofera oblongifolia",
+      "Jasminum grandiflorum",
+      "Melilotus albus",
+      "Moringa peregrina",
+      "Pluchea arabica",
+      "Prosopis cineraria",
+      "Pulicaria glutinosa",
+      "Stellaria media",
+      "Tagetes erecta",
+      "Teucrium stocksianum",
+      "Zataria multiflora",
+      "Ziziphus spina-christi"
+    ],
+    "target": "Pain relief"
+  },
+  {
+    "id": "condition_ar-031",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج تسكين الألم؟",
+    "gold_plants": [
+      "Acridocarpus orientalis",
+      "Alhagi graecorum",
+      "Aloe dhofarensis",
+      "Argemone mexicana",
+      "Artemisia herba-alba",
+      "Capparis spinosa",
+      "Chenopodium murale",
+      "Cinnamomum zeylanicum",
+      "Citrus aurantifolia",
+      "Cleome gynandra",
+      "Commiphora gileadensis",
+      "Cordia myxa",
+      "Cucumis prophetarum",
+      "Datura innoxia",
+      "Euryops arabicus",
+      "Glinus lotoides",
+      "Haplophyllum tuberculatum",
+      "Indigofera oblongifolia",
+      "Jasminum grandiflorum",
+      "Melilotus albus",
+      "Moringa peregrina",
+      "Pluchea arabica",
+      "Prosopis cineraria",
+      "Pulicaria glutinosa",
+      "Stellaria media",
+      "Tagetes erecta",
+      "Teucrium stocksianum",
+      "Zataria multiflora",
+      "Ziziphus spina-christi"
+    ],
+    "target": "Pain relief"
+  },
+  {
+    "id": "condition_label-032",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for parasitic infections?",
+    "gold_plants": [
+      "Calotropis procera",
+      "Fumaria parviflora"
+    ],
+    "target": "Parasitic infections"
+  },
+  {
+    "id": "condition_synonym-025",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants are used against intestinal worms?",
+    "gold_plants": [
+      "Calotropis procera",
+      "Fumaria parviflora"
+    ],
+    "target": "Parasitic infections"
+  },
+  {
+    "id": "condition_ar-032",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الإصابات الطفيلية؟",
+    "gold_plants": [
+      "Calotropis procera",
+      "Fumaria parviflora"
+    ],
+    "target": "Parasitic infections"
+  },
+  {
+    "id": "condition_label-033",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for respiratory disorders?",
+    "gold_plants": [
+      "Cinnamomum zeylanicum"
+    ],
+    "target": "Respiratory disorders"
+  },
+  {
+    "id": "condition_lay-014",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants help with breathing problems?",
+    "gold_plants": [
+      "Cinnamomum zeylanicum"
+    ],
+    "target": "Respiratory disorders"
+  },
+  {
+    "id": "condition_ar-033",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج أمراض الجهاز التنفسي؟",
+    "gold_plants": [
+      "Cinnamomum zeylanicum"
+    ],
+    "target": "Respiratory disorders"
+  },
+  {
+    "id": "condition_label-034",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for rheumatism / arthritis?",
+    "gold_plants": [
+      "Allium sativum",
+      "Calotropis procera",
+      "Capparis spinosa",
+      "Cinnamomum zeylanicum",
+      "Commiphora wightii",
+      "Olea europaea",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Rheumatism / Arthritis"
+  },
+  {
+    "id": "condition_synonym-026",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants help with arthritis?",
+    "gold_plants": [
+      "Allium sativum",
+      "Calotropis procera",
+      "Capparis spinosa",
+      "Cinnamomum zeylanicum",
+      "Commiphora wightii",
+      "Olea europaea",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Rheumatism / Arthritis"
+  },
+  {
+    "id": "condition_lay-015",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "What helps with aching joints?",
+    "gold_plants": [
+      "Allium sativum",
+      "Calotropis procera",
+      "Capparis spinosa",
+      "Cinnamomum zeylanicum",
+      "Commiphora wightii",
+      "Olea europaea",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Rheumatism / Arthritis"
+  },
+  {
+    "id": "condition_ar-034",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الروماتيزم / التهاب المفاصل؟",
+    "gold_plants": [
+      "Allium sativum",
+      "Calotropis procera",
+      "Capparis spinosa",
+      "Cinnamomum zeylanicum",
+      "Commiphora wightii",
+      "Olea europaea",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Rheumatism / Arthritis"
+  },
+  {
+    "id": "condition_label-035",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for skin disorders?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Aloe dhofarensis",
+      "Ammi majus",
+      "Anagallis arvensis",
+      "Calotropis procera",
+      "Cleome brachycarpa",
+      "Ecbolium viride",
+      "Fagonia schweinfurthii",
+      "Fumaria parviflora",
+      "Gomphocarpus fruticosus",
+      "Heliotropium longiflorum",
+      "Melilotus indicus",
+      "Nerium oleander",
+      "Pergularia tomentosa",
+      "Portulaca oleracea",
+      "Sarcostemma viminale"
+    ],
+    "target": "Skin disorders"
+  },
+  {
+    "id": "condition_synonym-027",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants treat skin rashes?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Aloe dhofarensis",
+      "Ammi majus",
+      "Anagallis arvensis",
+      "Calotropis procera",
+      "Cleome brachycarpa",
+      "Ecbolium viride",
+      "Fagonia schweinfurthii",
+      "Fumaria parviflora",
+      "Gomphocarpus fruticosus",
+      "Heliotropium longiflorum",
+      "Melilotus indicus",
+      "Nerium oleander",
+      "Pergularia tomentosa",
+      "Portulaca oleracea",
+      "Sarcostemma viminale"
+    ],
+    "target": "Skin disorders"
+  },
+  {
+    "id": "condition_lay-016",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "What plants are applied to itchy skin?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Aloe dhofarensis",
+      "Ammi majus",
+      "Anagallis arvensis",
+      "Calotropis procera",
+      "Cleome brachycarpa",
+      "Ecbolium viride",
+      "Fagonia schweinfurthii",
+      "Fumaria parviflora",
+      "Gomphocarpus fruticosus",
+      "Heliotropium longiflorum",
+      "Melilotus indicus",
+      "Nerium oleander",
+      "Pergularia tomentosa",
+      "Portulaca oleracea",
+      "Sarcostemma viminale"
+    ],
+    "target": "Skin disorders"
+  },
+  {
+    "id": "condition_ar-035",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج الأمراض الجلدية؟",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Aloe dhofarensis",
+      "Ammi majus",
+      "Anagallis arvensis",
+      "Calotropis procera",
+      "Cleome brachycarpa",
+      "Ecbolium viride",
+      "Fagonia schweinfurthii",
+      "Fumaria parviflora",
+      "Gomphocarpus fruticosus",
+      "Heliotropium longiflorum",
+      "Melilotus indicus",
+      "Nerium oleander",
+      "Pergularia tomentosa",
+      "Portulaca oleracea",
+      "Sarcostemma viminale"
+    ],
+    "target": "Skin disorders"
+  },
+  {
+    "id": "condition_label-036",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for stomach ailments?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Caralluma flava",
+      "Chenopodium murale",
+      "Citrus aurantifolia",
+      "Cucumis prophetarum",
+      "Lavandula dhofarensis",
+      "Pulicaria glutinosa",
+      "Reichardia tingitana",
+      "Teucrium stocksianum",
+      "Zataria multiflora",
+      "Zingiber officinale"
+    ],
+    "target": "Stomach ailments"
+  },
+  {
+    "id": "condition_synonym-028",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants help with stomachache?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Caralluma flava",
+      "Chenopodium murale",
+      "Citrus aurantifolia",
+      "Cucumis prophetarum",
+      "Lavandula dhofarensis",
+      "Pulicaria glutinosa",
+      "Reichardia tingitana",
+      "Teucrium stocksianum",
+      "Zataria multiflora",
+      "Zingiber officinale"
+    ],
+    "target": "Stomach ailments"
+  },
+  {
+    "id": "condition_lay-017",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "What herbs soothe an upset tummy?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Caralluma flava",
+      "Chenopodium murale",
+      "Citrus aurantifolia",
+      "Cucumis prophetarum",
+      "Lavandula dhofarensis",
+      "Pulicaria glutinosa",
+      "Reichardia tingitana",
+      "Teucrium stocksianum",
+      "Zataria multiflora",
+      "Zingiber officinale"
+    ],
+    "target": "Stomach ailments"
+  },
+  {
+    "id": "condition_ar-036",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج أمراض المعدة؟",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Caralluma flava",
+      "Chenopodium murale",
+      "Citrus aurantifolia",
+      "Cucumis prophetarum",
+      "Lavandula dhofarensis",
+      "Pulicaria glutinosa",
+      "Reichardia tingitana",
+      "Teucrium stocksianum",
+      "Zataria multiflora",
+      "Zingiber officinale"
+    ],
+    "target": "Stomach ailments"
+  },
+  {
+    "id": "condition_label-037",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for toothache?",
+    "gold_plants": [
+      "Aerva javanica",
+      "Asphodelus tenuifolius",
+      "Calligonum comosum",
+      "Dodonaea viscosa",
+      "Eugenia caryophyllus",
+      "Maerua crassifolia",
+      "Morus nigra",
+      "Prosopis cineraria",
+      "Ricinus communis",
+      "Solanum incanum"
+    ],
+    "target": "Toothache"
+  },
+  {
+    "id": "condition_synonym-029",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants relieve tooth pain?",
+    "gold_plants": [
+      "Aerva javanica",
+      "Asphodelus tenuifolius",
+      "Calligonum comosum",
+      "Dodonaea viscosa",
+      "Eugenia caryophyllus",
+      "Maerua crassifolia",
+      "Morus nigra",
+      "Prosopis cineraria",
+      "Ricinus communis",
+      "Solanum incanum"
+    ],
+    "target": "Toothache"
+  },
+  {
+    "id": "condition_lay-018",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "What do people chew for sore teeth?",
+    "gold_plants": [
+      "Aerva javanica",
+      "Asphodelus tenuifolius",
+      "Calligonum comosum",
+      "Dodonaea viscosa",
+      "Eugenia caryophyllus",
+      "Maerua crassifolia",
+      "Morus nigra",
+      "Prosopis cineraria",
+      "Ricinus communis",
+      "Solanum incanum"
+    ],
+    "target": "Toothache"
+  },
+  {
+    "id": "condition_ar-037",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج ألم الأسنان؟",
+    "gold_plants": [
+      "Aerva javanica",
+      "Asphodelus tenuifolius",
+      "Calligonum comosum",
+      "Dodonaea viscosa",
+      "Eugenia caryophyllus",
+      "Maerua crassifolia",
+      "Morus nigra",
+      "Prosopis cineraria",
+      "Ricinus communis",
+      "Solanum incanum"
+    ],
+    "target": "Toothache"
+  },
+  {
+    "id": "condition_label-038",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for ulcers?",
+    "gold_plants": [
+      "Acacia nilotica",
+      "Anagallis arvensis",
+      "Boswellia sacra",
+      "Calligonum comosum",
+      "Capparis spinosa",
+      "Commiphora gileadensis",
+      "Heliotropium kotschyi",
+      "Launaea intubace",
+      "Lawsonia inermis",
+      "Malva parviflora",
+      "Myrtus communis",
+      "Nerium oleander",
+      "Phyla nodiflora",
+      "Ricinus communis",
+      "Salvadora persica",
+      "Stellaria media",
+      "Tephrosia purpurea",
+      "Teucrium polium"
+    ],
+    "target": "Ulcers"
+  },
+  {
+    "id": "condition_ar-038",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج القرحة؟",
+    "gold_plants": [
+      "Acacia nilotica",
+      "Anagallis arvensis",
+      "Boswellia sacra",
+      "Calligonum comosum",
+      "Capparis spinosa",
+      "Commiphora gileadensis",
+      "Heliotropium kotschyi",
+      "Launaea intubace",
+      "Lawsonia inermis",
+      "Malva parviflora",
+      "Myrtus communis",
+      "Nerium oleander",
+      "Phyla nodiflora",
+      "Ricinus communis",
+      "Salvadora persica",
+      "Stellaria media",
+      "Tephrosia purpurea",
+      "Teucrium polium"
+    ],
+    "target": "Ulcers"
+  },
+  {
+    "id": "condition_label-039",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for urinary disorders?",
+    "gold_plants": [
+      "Ammi majus"
+    ],
+    "target": "Urinary disorders"
+  },
+  {
+    "id": "condition_lay-019",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "What can help with a burning feeling when urinating?",
+    "gold_plants": [
+      "Ammi majus"
+    ],
+    "target": "Urinary disorders"
+  },
+  {
+    "id": "condition_ar-039",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج اضطرابات المسالك البولية؟",
+    "gold_plants": [
+      "Ammi majus"
+    ],
+    "target": "Urinary disorders"
+  },
+  {
+    "id": "condition_label-040",
+    "type": "condition_label",
+    "lang": "en",
+    "question": "Which plants are used for wound healing?",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Aloe dhofarensis",
+      "Boswellia sacra",
+      "Chrozophora oblongifolia",
+      "Commiphora wightii",
+      "Euphorbia granulata",
+      "Euphorbia schimperi",
+      "Euryops arabicus",
+      "Fagonia schweinfurthii",
+      "Lantana camara",
+      "Phyla nodiflora",
+      "Plantago coronopus",
+      "Sarcostemma viminale",
+      "Stellaria media",
+      "Tephrosia apollinea"
+    ],
+    "target": "Wound healing"
+  },
+  {
+    "id": "condition_synonym-030",
+    "type": "condition_synonym",
+    "lang": "en",
+    "question": "Which plants help wounds heal?",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Aloe dhofarensis",
+      "Boswellia sacra",
+      "Chrozophora oblongifolia",
+      "Commiphora wightii",
+      "Euphorbia granulata",
+      "Euphorbia schimperi",
+      "Euryops arabicus",
+      "Fagonia schweinfurthii",
+      "Lantana camara",
+      "Phyla nodiflora",
+      "Plantago coronopus",
+      "Sarcostemma viminale",
+      "Stellaria media",
+      "Tephrosia apollinea"
+    ],
+    "target": "Wound healing"
+  },
+  {
+    "id": "condition_lay-020",
+    "type": "condition_lay",
+    "lang": "en",
+    "question": "Which plants are put on cuts?",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Aloe dhofarensis",
+      "Boswellia sacra",
+      "Chrozophora oblongifolia",
+      "Commiphora wightii",
+      "Euphorbia granulata",
+      "Euphorbia schimperi",
+      "Euryops arabicus",
+      "Fagonia schweinfurthii",
+      "Lantana camara",
+      "Phyla nodiflora",
+      "Plantago coronopus",
+      "Sarcostemma viminale",
+      "Stellaria media",
+      "Tephrosia apollinea"
+    ],
+    "target": "Wound healing"
+  },
+  {
+    "id": "condition_ar-040",
+    "type": "condition_ar",
+    "lang": "ar",
+    "question": "ما النباتات المستخدمة لعلاج التئام الجروح؟",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Aloe dhofarensis",
+      "Boswellia sacra",
+      "Chrozophora oblongifolia",
+      "Commiphora wightii",
+      "Euphorbia granulata",
+      "Euphorbia schimperi",
+      "Euryops arabicus",
+      "Fagonia schweinfurthii",
+      "Lantana camara",
+      "Phyla nodiflora",
+      "Plantago coronopus",
+      "Sarcostemma viminale",
+      "Stellaria media",
+      "Tephrosia apollinea"
+    ],
+    "target": "Wound healing"
+  },
+  {
+    "id": "plant_scientific-001",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Solanum incanum used for in traditional medicine?",
+    "gold_plants": [
+      "Solanum incanum"
+    ],
+    "target": "Solanum incanum"
+  },
+  {
+    "id": "plant_scientific-002",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Phoenix dactylifera used for in traditional medicine?",
+    "gold_plants": [
+      "Phoenix dactylifera"
+    ],
+    "target": "Phoenix dactylifera"
+  },
+  {
+    "id": "plant_scientific-003",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Anabasis setifera used for in traditional medicine?",
+    "gold_plants": [
+      "Anabasis setifera"
+    ],
+    "target": "Anabasis setifera"
+  },
+  {
+    "id": "plant_scientific-004",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Cleome gynandra used for in traditional medicine?",
+    "gold_plants": [
+      "Cleome gynandra"
+    ],
+    "target": "Cleome gynandra"
+  },
+  {
+    "id": "plant_scientific-005",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Capparis decidua used for in traditional medicine?",
+    "gold_plants": [
+      "Capparis decidua"
+    ],
+    "target": "Capparis decidua"
+  },
+  {
+    "id": "plant_scientific-006",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Commiphora wightii used for in traditional medicine?",
+    "gold_plants": [
+      "Commiphora wightii"
+    ],
+    "target": "Commiphora wightii"
+  },
+  {
+    "id": "plant_scientific-007",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Cichorium intybus used for in traditional medicine?",
+    "gold_plants": [
+      "Cichorium intybus"
+    ],
+    "target": "Cichorium intybus"
+  },
+  {
+    "id": "plant_scientific-008",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Rhazya stricta used for in traditional medicine?",
+    "gold_plants": [
+      "Rhazya stricta"
+    ],
+    "target": "Rhazya stricta"
+  },
+  {
+    "id": "plant_scientific-009",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Limonium axillare used for in traditional medicine?",
+    "gold_plants": [
+      "Limonium axillare"
+    ],
+    "target": "Limonium axillare"
+  },
+  {
+    "id": "plant_scientific-010",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Leptadenia pyrotechnica used for in traditional medicine?",
+    "gold_plants": [
+      "Leptadenia pyrotechnica"
+    ],
+    "target": "Leptadenia pyrotechnica"
+  },
+  {
+    "id": "plant_scientific-011",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Plocama aucheri used for in traditional medicine?",
+    "gold_plants": [
+      "Plocama aucheri"
+    ],
+    "target": "Plocama aucheri"
+  },
+  {
+    "id": "plant_scientific-012",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Salvia aegyptiaca used for in traditional medicine?",
+    "gold_plants": [
+      "Salvia aegyptiaca"
+    ],
+    "target": "Salvia aegyptiaca"
+  },
+  {
+    "id": "plant_scientific-013",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Chenopodium murale used for in traditional medicine?",
+    "gold_plants": [
+      "Chenopodium murale"
+    ],
+    "target": "Chenopodium murale"
+  },
+  {
+    "id": "plant_scientific-014",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Celosia argentea used for in traditional medicine?",
+    "gold_plants": [
+      "Celosia argentea"
+    ],
+    "target": "Celosia argentea"
+  },
+  {
+    "id": "plant_scientific-015",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Nerium oleander used for in traditional medicine?",
+    "gold_plants": [
+      "Nerium oleander"
+    ],
+    "target": "Nerium oleander"
+  },
+  {
+    "id": "plant_scientific-016",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Commiphora gileadensis used for in traditional medicine?",
+    "gold_plants": [
+      "Commiphora gileadensis"
+    ],
+    "target": "Commiphora gileadensis"
+  },
+  {
+    "id": "plant_scientific-017",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Cadaba farinosa used for in traditional medicine?",
+    "gold_plants": [
+      "Cadaba farinosa"
+    ],
+    "target": "Cadaba farinosa"
+  },
+  {
+    "id": "plant_scientific-018",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Olea europaea used for in traditional medicine?",
+    "gold_plants": [
+      "Olea europaea"
+    ],
+    "target": "Olea europaea"
+  },
+  {
+    "id": "plant_scientific-019",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Ruta chalepensis used for in traditional medicine?",
+    "gold_plants": [
+      "Ruta chalepensis"
+    ],
+    "target": "Ruta chalepensis"
+  },
+  {
+    "id": "plant_scientific-020",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Fagonia schweinfurthii used for in traditional medicine?",
+    "gold_plants": [
+      "Fagonia schweinfurthii"
+    ],
+    "target": "Fagonia schweinfurthii"
+  },
+  {
+    "id": "plant_scientific-021",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Rumex vesicarius used for in traditional medicine?",
+    "gold_plants": [
+      "Rumex vesicarius"
+    ],
+    "target": "Rumex vesicarius"
+  },
+  {
+    "id": "plant_scientific-022",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Anastatica hierochuntica used for in traditional medicine?",
+    "gold_plants": [
+      "Anastatica hierochuntica"
+    ],
+    "target": "Anastatica hierochuntica"
+  },
+  {
+    "id": "plant_scientific-023",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Lantana camara used for in traditional medicine?",
+    "gold_plants": [
+      "Lantana camara"
+    ],
+    "target": "Lantana camara"
+  },
+  {
+    "id": "plant_scientific-024",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Ocimum forsskaolii used for in traditional medicine?",
+    "gold_plants": [
+      "Ocimum forsskaolii"
+    ],
+    "target": "Ocimum forsskaolii"
+  },
+  {
+    "id": "plant_scientific-025",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Commiphora myrrha used for in traditional medicine?",
+    "gold_plants": [
+      "Commiphora myrrha"
+    ],
+    "target": "Commiphora myrrha"
+  },
+  {
+    "id": "plant_scientific-026",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Cinnamomum zeylanicum used for in traditional medicine?",
+    "gold_plants": [
+      "Cinnamomum zeylanicum"
+    ],
+    "target": "Cinnamomum zeylanicum"
+  },
+  {
+    "id": "plant_scientific-027",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Cleome rupicola used for in traditional medicine?",
+    "gold_plants": [
+      "Cleome rupicola"
+    ],
+    "target": "Cleome rupicola"
+  },
+  {
+    "id": "plant_scientific-028",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Mesembryanthemum nodiflorum used for in traditional medicine?",
+    "gold_plants": [
+      "Mesembryanthemum nodiflorum"
+    ],
+    "target": "Mesembryanthemum nodiflorum"
+  },
+  {
+    "id": "plant_scientific-029",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Pulicaria glutinosa used for in traditional medicine?",
+    "gold_plants": [
+      "Pulicaria glutinosa"
+    ],
+    "target": "Pulicaria glutinosa"
+  },
+  {
+    "id": "plant_scientific-030",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Solanum nigrum used for in traditional medicine?",
+    "gold_plants": [
+      "Solanum nigrum"
+    ],
+    "target": "Solanum nigrum"
+  },
+  {
+    "id": "plant_scientific-031",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Acacia ehrenbergiana used for in traditional medicine?",
+    "gold_plants": [
+      "Acacia ehrenbergiana"
+    ],
+    "target": "Acacia ehrenbergiana"
+  },
+  {
+    "id": "plant_scientific-032",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Ziziphus spina-christi used for in traditional medicine?",
+    "gold_plants": [
+      "Ziziphus spina-christi"
+    ],
+    "target": "Ziziphus spina-christi"
+  },
+  {
+    "id": "plant_scientific-033",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Pluchea arabica used for in traditional medicine?",
+    "gold_plants": [
+      "Pluchea arabica"
+    ],
+    "target": "Pluchea arabica"
+  },
+  {
+    "id": "plant_scientific-034",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Datura metel used for in traditional medicine?",
+    "gold_plants": [
+      "Datura metel"
+    ],
+    "target": "Datura metel"
+  },
+  {
+    "id": "plant_scientific-035",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Ricinus communis used for in traditional medicine?",
+    "gold_plants": [
+      "Ricinus communis"
+    ],
+    "target": "Ricinus communis"
+  },
+  {
+    "id": "plant_scientific-036",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Phyla nodiflora used for in traditional medicine?",
+    "gold_plants": [
+      "Phyla nodiflora"
+    ],
+    "target": "Phyla nodiflora"
+  },
+  {
+    "id": "plant_scientific-037",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Lycium shawii used for in traditional medicine?",
+    "gold_plants": [
+      "Lycium shawii"
+    ],
+    "target": "Lycium shawii"
+  },
+  {
+    "id": "plant_scientific-038",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Prosopis cineraria used for in traditional medicine?",
+    "gold_plants": [
+      "Prosopis cineraria"
+    ],
+    "target": "Prosopis cineraria"
+  },
+  {
+    "id": "plant_scientific-039",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Pentatropis nivalis used for in traditional medicine?",
+    "gold_plants": [
+      "Pentatropis nivalis"
+    ],
+    "target": "Pentatropis nivalis"
+  },
+  {
+    "id": "plant_scientific-040",
+    "type": "plant_scientific",
+    "lang": "en",
+    "question": "What is Astragalus fasciculifolius used for in traditional medicine?",
+    "gold_plants": [
+      "Astragalus fasciculifolius"
+    ],
+    "target": "Astragalus fasciculifolius"
+  },
+  {
+    "id": "plant_local-001",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Alooq used for?",
+    "gold_plants": [
+      "Alhagi graecorum"
+    ],
+    "target": "Alhagi graecorum",
+    "local_name": "Alooq"
+  },
+  {
+    "id": "plant_local-002",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Sharinjiban used for?",
+    "gold_plants": [
+      "Solanum incanum"
+    ],
+    "target": "Solanum incanum",
+    "local_name": "Sharinjiban"
+  },
+  {
+    "id": "plant_local-003",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Khizima used for?",
+    "gold_plants": [
+      "Cleome brachycarpa"
+    ],
+    "target": "Cleome brachycarpa",
+    "local_name": "Khizima"
+  },
+  {
+    "id": "plant_local-004",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Suad used for?",
+    "gold_plants": [
+      "Seidlitzia rosmarinus"
+    ],
+    "target": "Seidlitzia rosmarinus",
+    "local_name": "Suad"
+  },
+  {
+    "id": "plant_local-005",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is hambaz used for?",
+    "gold_plants": [
+      "Glinus lotoides"
+    ],
+    "target": "Glinus lotoides",
+    "local_name": "hambaz"
+  },
+  {
+    "id": "plant_local-006",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Ghelinbah used for?",
+    "gold_plants": [
+      "Portulaca oleracea"
+    ],
+    "target": "Portulaca oleracea",
+    "local_name": "Ghelinbah"
+  },
+  {
+    "id": "plant_local-007",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Shuha used for?",
+    "gold_plants": [
+      "Artemisia herba-alba"
+    ],
+    "target": "Artemisia herba-alba",
+    "local_name": "Shuha"
+  },
+  {
+    "id": "plant_local-008",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Kharkhash used for?",
+    "gold_plants": [
+      "Senna holosericea"
+    ],
+    "target": "Senna holosericea",
+    "local_name": "Kharkhash"
+  },
+  {
+    "id": "plant_local-009",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Marakh used for?",
+    "gold_plants": [
+      "Leptadenia pyrotechnica"
+    ],
+    "target": "Leptadenia pyrotechnica",
+    "local_name": "Marakh"
+  },
+  {
+    "id": "plant_local-010",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Sidr used for?",
+    "gold_plants": [
+      "Ziziphus spina-christi"
+    ],
+    "target": "Ziziphus spina-christi",
+    "local_name": "Sidr"
+  },
+  {
+    "id": "plant_local-011",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Al alan used for?",
+    "gold_plants": [
+      "Juniperus excelsa"
+    ],
+    "target": "Juniperus excelsa",
+    "local_name": "Al alan"
+  },
+  {
+    "id": "plant_local-012",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Ahasyt used for?",
+    "gold_plants": [
+      "Indigofera oblongifolia"
+    ],
+    "target": "Indigofera oblongifolia",
+    "local_name": "Ahasyt"
+  },
+  {
+    "id": "plant_local-013",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Shiraj used for?",
+    "gold_plants": [
+      "Dodonaea angustifolia"
+    ],
+    "target": "Dodonaea angustifolia",
+    "local_name": "Shiraj"
+  },
+  {
+    "id": "plant_local-014",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Alrashad used for?",
+    "gold_plants": [
+      "Lepidium sativum"
+    ],
+    "target": "Lepidium sativum",
+    "local_name": "Alrashad"
+  },
+  {
+    "id": "plant_local-015",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Khansur used for?",
+    "gold_plants": [
+      "Caralluma arabica"
+    ],
+    "target": "Caralluma arabica",
+    "local_name": "Khansur"
+  },
+  {
+    "id": "plant_local-016",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Sheka used for?",
+    "gold_plants": [
+      "Fagonia indica"
+    ],
+    "target": "Fagonia indica",
+    "local_name": "Sheka"
+  },
+  {
+    "id": "plant_local-017",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Alqadb used for?",
+    "gold_plants": [
+      "Cadaba heterotricha"
+    ],
+    "target": "Cadaba heterotricha",
+    "local_name": "Alqadb"
+  },
+  {
+    "id": "plant_local-018",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Lumat Al housh used for?",
+    "gold_plants": [
+      "Cucumis prophetarum"
+    ],
+    "target": "Cucumis prophetarum",
+    "local_name": "Lumat Al housh"
+  },
+  {
+    "id": "plant_local-019",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Muqusatan used for?",
+    "gold_plants": [
+      "Lantana camara"
+    ],
+    "target": "Lantana camara",
+    "local_name": "Muqusatan"
+  },
+  {
+    "id": "plant_local-020",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Qanfar used for?",
+    "gold_plants": [
+      "Capparis cartilaginea"
+    ],
+    "target": "Capparis cartilaginea",
+    "local_name": "Qanfar"
+  },
+  {
+    "id": "plant_local-021",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Beedowl used for?",
+    "gold_plants": [
+      "Sarcostemma viminale"
+    ],
+    "target": "Sarcostemma viminale",
+    "local_name": "Beedowl"
+  },
+  {
+    "id": "plant_local-022",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Ishrik used for?",
+    "gold_plants": [
+      "Senna italica"
+    ],
+    "target": "Senna italica",
+    "local_name": "Ishrik"
+  },
+  {
+    "id": "plant_local-023",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Nadwat used for?",
+    "gold_plants": [
+      "Cressa cretica"
+    ],
+    "target": "Cressa cretica",
+    "local_name": "Nadwat"
+  },
+  {
+    "id": "plant_local-024",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is nishtayn used for?",
+    "gold_plants": [
+      "Cocculus pendulus"
+    ],
+    "target": "Cocculus pendulus",
+    "local_name": "nishtayn"
+  },
+  {
+    "id": "plant_local-025",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is nafal used for?",
+    "gold_plants": [
+      "Melilotus albus"
+    ],
+    "target": "Melilotus albus",
+    "local_name": "nafal"
+  },
+  {
+    "id": "plant_local-026",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Almakhmaliat used for?",
+    "gold_plants": [
+      "Tagetes erecta"
+    ],
+    "target": "Tagetes erecta",
+    "local_name": "Almakhmaliat"
+  },
+  {
+    "id": "plant_local-027",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Gard used for?",
+    "gold_plants": [
+      "Melilotus indicus"
+    ],
+    "target": "Melilotus indicus",
+    "local_name": "Gard"
+  },
+  {
+    "id": "plant_local-028",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Sana makki used for?",
+    "gold_plants": [
+      "Cassia acutifolia"
+    ],
+    "target": "Cassia acutifolia",
+    "local_name": "Sana makki"
+  },
+  {
+    "id": "plant_local-029",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Sookof used for?",
+    "gold_plants": [
+      "Commiphora gileadensis"
+    ],
+    "target": "Commiphora gileadensis",
+    "local_name": "Sookof"
+  },
+  {
+    "id": "plant_local-030",
+    "type": "plant_local",
+    "lang": "en",
+    "question": "What is Abukareem used for?",
+    "gold_plants": [
+      "Cleome gynandra"
+    ],
+    "target": "Cleome gynandra",
+    "local_name": "Abukareem"
+  },
+  {
+    "id": "plant_local_ar-001",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات شكاع؟",
+    "gold_plants": [
+      "Fagonia indica"
+    ],
+    "target": "Fagonia indica",
+    "local_name": "شكاع"
+  },
+  {
+    "id": "plant_local_ar-002",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات درّ الكبة؟",
+    "gold_plants": [
+      "Caralluma flava"
+    ],
+    "target": "Caralluma flava",
+    "local_name": "درّ الكبة"
+  },
+  {
+    "id": "plant_local_ar-003",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات حرنكش؟",
+    "gold_plants": [
+      "Physalis minima"
+    ],
+    "target": "Physalis minima",
+    "local_name": "حرنكش"
+  },
+  {
+    "id": "plant_local_ar-004",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات رعي الحمام؟",
+    "gold_plants": [
+      "Verbena officinalis"
+    ],
+    "target": "Verbena officinalis",
+    "local_name": "رعي الحمام"
+  },
+  {
+    "id": "plant_local_ar-005",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات حمات؟",
+    "gold_plants": [
+      "Arnebia hispidissima"
+    ],
+    "target": "Arnebia hispidissima",
+    "local_name": "حمات"
+  },
+  {
+    "id": "plant_local_ar-006",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات سيداف؟",
+    "gold_plants": [
+      "Pteropyrum scoparium"
+    ],
+    "target": "Pteropyrum scoparium",
+    "local_name": "سيداف"
+  },
+  {
+    "id": "plant_local_ar-007",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات القا؟",
+    "gold_plants": [
+      "Dipterygium glaucum"
+    ],
+    "target": "Dipterygium glaucum",
+    "local_name": "القا"
+  },
+  {
+    "id": "plant_local_ar-008",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات المخملية؟",
+    "gold_plants": [
+      "Tagetes erecta"
+    ],
+    "target": "Tagetes erecta",
+    "local_name": "المخملية"
+  },
+  {
+    "id": "plant_local_ar-009",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات ثعب؟",
+    "gold_plants": [
+      "Ficus cordata"
+    ],
+    "target": "Ficus cordata",
+    "local_name": "ثعب"
+  },
+  {
+    "id": "plant_local_ar-010",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات إشرِك؟",
+    "gold_plants": [
+      "Senna italica"
+    ],
+    "target": "Senna italica",
+    "local_name": "إشرِك"
+  },
+  {
+    "id": "plant_local_ar-011",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات شجرة الوحش؟",
+    "gold_plants": [
+      "Cleome rupicola"
+    ],
+    "target": "Cleome rupicola",
+    "local_name": "شجرة الوحش"
+  },
+  {
+    "id": "plant_local_ar-012",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات سدر؟",
+    "gold_plants": [
+      "Ziziphus spina-christi"
+    ],
+    "target": "Ziziphus spina-christi",
+    "local_name": "سدر"
+  },
+  {
+    "id": "plant_local_ar-013",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات الكيف؟",
+    "gold_plants": [
+      "Cannabis sativa"
+    ],
+    "target": "Cannabis sativa",
+    "local_name": "الكيف"
+  },
+  {
+    "id": "plant_local_ar-014",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات إمتز؟",
+    "gold_plants": [
+      "Euphorbia schimperi"
+    ],
+    "target": "Euphorbia schimperi",
+    "local_name": "إمتز"
+  },
+  {
+    "id": "plant_local_ar-015",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات الخطط؟",
+    "gold_plants": [
+      "Ammi majus"
+    ],
+    "target": "Ammi majus",
+    "local_name": "الخطط"
+  },
+  {
+    "id": "plant_local_ar-016",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات القضب؟",
+    "gold_plants": [
+      "Cadaba heterotricha"
+    ],
+    "target": "Cadaba heterotricha",
+    "local_name": "القضب"
+  },
+  {
+    "id": "plant_local_ar-017",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات سلي؟",
+    "gold_plants": [
+      "Cornulaca monacantha"
+    ],
+    "target": "Cornulaca monacantha",
+    "local_name": "سلي"
+  },
+  {
+    "id": "plant_local_ar-018",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات حلب؟",
+    "gold_plants": [
+      "Euphorbia granulata"
+    ],
+    "target": "Euphorbia granulata",
+    "local_name": "حلب"
+  },
+  {
+    "id": "plant_local_ar-019",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات نقش؟",
+    "gold_plants": [
+      "Juglans regia"
+    ],
+    "target": "Juglans regia",
+    "local_name": "نقش"
+  },
+  {
+    "id": "plant_local_ar-020",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات أبو كريم؟",
+    "gold_plants": [
+      "Cleome gynandra"
+    ],
+    "target": "Cleome gynandra",
+    "local_name": "أبو كريم"
+  },
+  {
+    "id": "plant_local_ar-021",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات العشر؟",
+    "gold_plants": [
+      "Calotropis procera"
+    ],
+    "target": "Calotropis procera",
+    "local_name": "العشر"
+  },
+  {
+    "id": "plant_local_ar-022",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات المرّ؟",
+    "gold_plants": [
+      "Commiphora myrrha"
+    ],
+    "target": "Commiphora myrrha",
+    "local_name": "المرّ"
+  },
+  {
+    "id": "plant_local_ar-023",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات الليمون البلدي؟",
+    "gold_plants": [
+      "Citrus aurantifolia"
+    ],
+    "target": "Citrus aurantifolia",
+    "local_name": "الليمون البلدي"
+  },
+  {
+    "id": "plant_local_ar-024",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات بوت؟",
+    "gold_plants": [
+      "Sideroxylon mascatense"
+    ],
+    "target": "Sideroxylon mascatense",
+    "local_name": "بوت"
+  },
+  {
+    "id": "plant_local_ar-025",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات سذاب؟",
+    "gold_plants": [
+      "Ruta chalepensis"
+    ],
+    "target": "Ruta chalepensis",
+    "local_name": "سذاب"
+  },
+  {
+    "id": "plant_local_ar-026",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات شعير شطرج؟",
+    "gold_plants": [
+      "Fumaria parviflora"
+    ],
+    "target": "Fumaria parviflora",
+    "local_name": "شعير شطرج"
+  },
+  {
+    "id": "plant_local_ar-027",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات جوز أو نقش؟",
+    "gold_plants": [
+      "Juglans cinerea"
+    ],
+    "target": "Juglans cinerea",
+    "local_name": "جوز أو نقش"
+  },
+  {
+    "id": "plant_local_ar-028",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات تين؟",
+    "gold_plants": [
+      "Ficus carica"
+    ],
+    "target": "Ficus carica",
+    "local_name": "تين"
+  },
+  {
+    "id": "plant_local_ar-029",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات حوّة؟",
+    "gold_plants": [
+      "Launaea intubace"
+    ],
+    "target": "Launaea intubace",
+    "local_name": "حوّة"
+  },
+  {
+    "id": "plant_local_ar-030",
+    "type": "plant_local_ar",
+    "lang": "ar",
+    "question": "ما استخدامات نبات خزيمة؟",
+    "gold_plants": [
+      "Cleome brachycarpa"
+    ],
+    "target": "Cleome brachycarpa",
+    "local_name": "خزيمة"
+  },
+  {
+    "id": "compound-001",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Aloe emodin?",
+    "gold_plants": [
+      "Asphodelus tenuifolius"
+    ],
+    "target": "Aloe emodin"
+  },
+  {
+    "id": "compound-002",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Perillene?",
+    "gold_plants": [
+      "Boswellia sacra"
+    ],
+    "target": "Perillene"
+  },
+  {
+    "id": "compound-003",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Verbascose?",
+    "gold_plants": [
+      "Lantana camara"
+    ],
+    "target": "Verbascose"
+  },
+  {
+    "id": "compound-004",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Taraxerol?",
+    "gold_plants": [
+      "Euphorbia hirta"
+    ],
+    "target": "Taraxerol"
+  },
+  {
+    "id": "compound-005",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Chrysin?",
+    "gold_plants": [
+      "Acalypha indica"
+    ],
+    "target": "Chrysin"
+  },
+  {
+    "id": "compound-006",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain p-Tolyl acetate?",
+    "gold_plants": [
+      "Boswellia sacra"
+    ],
+    "target": "p-Tolyl acetate"
+  },
+  {
+    "id": "compound-007",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Verbascotetraose?",
+    "gold_plants": [
+      "Lantana camara"
+    ],
+    "target": "Verbascotetraose"
+  },
+  {
+    "id": "compound-008",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Purpurenone?",
+    "gold_plants": [
+      "Tephrosia purpurea"
+    ],
+    "target": "Purpurenone"
+  },
+  {
+    "id": "compound-009",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Ferulic acid?",
+    "gold_plants": [
+      "Cadaba farinosa",
+      "Capparis decidua",
+      "Commiphora wightii"
+    ],
+    "target": "Ferulic acid"
+  },
+  {
+    "id": "compound-010",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Karanjin?",
+    "gold_plants": [
+      "Tephrosia purpurea"
+    ],
+    "target": "Karanjin"
+  },
+  {
+    "id": "compound-011",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain alpha-Camphorene?",
+    "gold_plants": [
+      "Commiphora wightii"
+    ],
+    "target": "alpha-Camphorene"
+  },
+  {
+    "id": "compound-012",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Cubane-1-ol?",
+    "gold_plants": [
+      "Boswellia sacra"
+    ],
+    "target": "Cubane-1-ol"
+  },
+  {
+    "id": "compound-013",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Piperitenone?",
+    "gold_plants": [
+      "Boswellia sacra"
+    ],
+    "target": "Piperitenone"
+  },
+  {
+    "id": "compound-014",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Chrysophanol?",
+    "gold_plants": [
+      "Asphodelus tenuifolius"
+    ],
+    "target": "Chrysophanol"
+  },
+  {
+    "id": "compound-015",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain [(1S,2R,3R,8R,11R,12R,15S,16R)-2,7,7,11,12-pentamethyl-15-[(2S)-2-methyl-5-oxooxolan-2-yl]-5-oxo-6-oxatetracyclo[9.7.0.02,8.012,16]octadecan-3-yl] acetate?",
+    "gold_plants": [
+      "Cleome brachycarpa"
+    ],
+    "target": "[(1S,2R,3R,8R,11R,12R,15S,16R)-2,7,7,11,12-pentamethyl-15-[(2S)-2-methyl-5-oxooxolan-2-yl]-5-oxo-6-oxatetracyclo[9.7.0.02,8.012,16]octadecan-3-yl] acetate"
+  },
+  {
+    "id": "compound-016",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain alpha-Eudesmol?",
+    "gold_plants": [
+      "Cleome brachycarpa"
+    ],
+    "target": "alpha-Eudesmol"
+  },
+  {
+    "id": "compound-017",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Oleanderol?",
+    "gold_plants": [
+      "Nerium oleander"
+    ],
+    "target": "Oleanderol"
+  },
+  {
+    "id": "compound-018",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Stachyose?",
+    "gold_plants": [
+      "Lantana camara"
+    ],
+    "target": "Stachyose"
+  },
+  {
+    "id": "compound-019",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain beta-Amyrin?",
+    "gold_plants": [
+      "Asphodelus tenuifolius",
+      "Calotropis procera",
+      "Euphorbia hirta"
+    ],
+    "target": "beta-Amyrin"
+  },
+  {
+    "id": "compound-020",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain D-Galactose?",
+    "gold_plants": [
+      "Datura innoxia",
+      "Lepidium sativum",
+      "Nerium oleander"
+    ],
+    "target": "D-Galactose"
+  },
+  {
+    "id": "compound-021",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Lupeol?",
+    "gold_plants": [
+      "Asphodelus tenuifolius"
+    ],
+    "target": "Lupeol"
+  },
+  {
+    "id": "compound-022",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Tricyclene?",
+    "gold_plants": [
+      "Zataria multiflora"
+    ],
+    "target": "Tricyclene"
+  },
+  {
+    "id": "compound-023",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Luteolin?",
+    "gold_plants": [
+      "Asphodelus tenuifolius"
+    ],
+    "target": "Luteolin"
+  },
+  {
+    "id": "compound-024",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Vitamin E?",
+    "gold_plants": [
+      "Oxalis corniculata"
+    ],
+    "target": "Vitamin E"
+  },
+  {
+    "id": "compound-025",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Guggulsterol I?",
+    "gold_plants": [
+      "Commiphora wightii"
+    ],
+    "target": "Guggulsterol I"
+  },
+  {
+    "id": "compound-026",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Flemichapparin C?",
+    "gold_plants": [
+      "Tephrosia purpurea"
+    ],
+    "target": "Flemichapparin C"
+  },
+  {
+    "id": "compound-027",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Rutin?",
+    "gold_plants": [
+      "Calotropis procera",
+      "Euphorbia hirta",
+      "Morus nigra",
+      "Nerium oleander"
+    ],
+    "target": "Rutin"
+  },
+  {
+    "id": "compound-028",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain (-)-Dehydroaromadendrene?",
+    "gold_plants": [
+      "Commiphora myrrha"
+    ],
+    "target": "(-)-Dehydroaromadendrene"
+  },
+  {
+    "id": "compound-029",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain 3-(1,5-Dimethyl-4-hexenyl)-6-methylene-1-cyclohexene?",
+    "gold_plants": [
+      "Commiphora myrrha"
+    ],
+    "target": "3-(1,5-Dimethyl-4-hexenyl)-6-methylene-1-cyclohexene"
+  },
+  {
+    "id": "compound-030",
+    "type": "compound",
+    "lang": "en",
+    "question": "Which plants contain Cubebol?",
+    "gold_plants": [
+      "Cleome brachycarpa"
+    ],
+    "target": "Cubebol"
+  },
+  {
+    "id": "family-001",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Aizoaceae family?",
+    "gold_plants": [
+      "Mesembryanthemum nodiflorum",
+      "Trianthema portulacastrum"
+    ],
+    "target": "Aizoaceae"
+  },
+  {
+    "id": "family-002",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Amaranthaceae family?",
+    "gold_plants": [
+      "Achyranthes aspera",
+      "Aerva javanica",
+      "Amaranthus viridis",
+      "Anabasis setifera",
+      "Celosia argentea",
+      "Chenopodium murale",
+      "Cornulaca monacantha",
+      "Digera muricata",
+      "Haloxylon salicornicum",
+      "Seidlitzia rosmarinus",
+      "Suaeda aegyptiaca"
+    ],
+    "target": "Amaranthaceae"
+  },
+  {
+    "id": "family-003",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Apiaceae family?",
+    "gold_plants": [
+      "Ammi majus",
+      "Cuminum cyminum"
+    ],
+    "target": "Apiaceae"
+  },
+  {
+    "id": "family-004",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Apocynaceae family?",
+    "gold_plants": [
+      "Calotropis procera",
+      "Caralluma arabica",
+      "Caralluma flava",
+      "Caralluma penicillata",
+      "Gomphocarpus fruticosus",
+      "Leptadenia pyrotechnica",
+      "Nerium oleander",
+      "Pentatropis nivalis",
+      "Pergularia tomentosa",
+      "Rhazya stricta",
+      "Sarcostemma viminale"
+    ],
+    "target": "Apocynaceae"
+  },
+  {
+    "id": "family-005",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Asphodelaceae family?",
+    "gold_plants": [
+      "Aloe barbedensis, A. dhofarensis, A. innermis",
+      "Aloe dhofarensis",
+      "Asphodelus tenuifolius"
+    ],
+    "target": "Asphodelaceae"
+  },
+  {
+    "id": "family-006",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Asteraceae family?",
+    "gold_plants": [
+      "Artemisia herba-alba",
+      "Carthamus tinctorius",
+      "Cichorium intybus",
+      "Eclipta prostrata",
+      "Euryops arabicus",
+      "Launaea intubace",
+      "Pluchea arabica",
+      "Pulicaria glutinosa",
+      "Reichardia tingitana",
+      "Sonchus oleraceus",
+      "Tagetes erecta",
+      "Vernonia cinerea"
+    ],
+    "target": "Asteraceae"
+  },
+  {
+    "id": "family-007",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Boraginaceae family?",
+    "gold_plants": [
+      "Arnebia hispidissima",
+      "Cordia myxa",
+      "Heliotropium bacciferum",
+      "Heliotropium kotschyi",
+      "Heliotropium longiflorum"
+    ],
+    "target": "Boraginaceae"
+  },
+  {
+    "id": "family-008",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Brassicaceae family?",
+    "gold_plants": [
+      "Anastatica hierochuntica",
+      "Lepidium sativum",
+      "Physorrhynchus chamaerapistrum",
+      "Sisymbrium irio"
+    ],
+    "target": "Brassicaceae"
+  },
+  {
+    "id": "family-009",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Burseraceae family?",
+    "gold_plants": [
+      "Boswellia sacra",
+      "Commiphora gileadensis",
+      "Commiphora myrrha",
+      "Commiphora wightii"
+    ],
+    "target": "Burseraceae"
+  },
+  {
+    "id": "family-010",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Capparaceae family?",
+    "gold_plants": [
+      "Cadaba farinosa",
+      "Cadaba heterotricha",
+      "Capparis cartilaginea",
+      "Capparis decidua",
+      "Capparis spinosa",
+      "Dipterygium glaucum",
+      "Maerua crassifolia",
+      "Stellaria media"
+    ],
+    "target": "Capparaceae"
+  },
+  {
+    "id": "family-011",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Cleomaceae family?",
+    "gold_plants": [
+      "Cleome brachycarpa",
+      "Cleome gynandra",
+      "Cleome rupicola"
+    ],
+    "target": "Cleomaceae"
+  },
+  {
+    "id": "family-012",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Convolvulaceae family?",
+    "gold_plants": [
+      "Convolvulus arvensis",
+      "Cressa cretica",
+      "Ipomoea pes-caprae"
+    ],
+    "target": "Convolvulaceae"
+  },
+  {
+    "id": "family-013",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Cucurbitaceae family?",
+    "gold_plants": [
+      "Citrullus colocynthis",
+      "Cucumis prophetarum"
+    ],
+    "target": "Cucurbitaceae"
+  },
+  {
+    "id": "family-014",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Euphorbiaceae family?",
+    "gold_plants": [
+      "Acalypha indica",
+      "Chrozophora oblongifolia",
+      "Euphorbia granulata",
+      "Euphorbia hirta",
+      "Euphorbia larica",
+      "Euphorbia schimperi",
+      "Ricinus communis"
+    ],
+    "target": "Euphorbiaceae"
+  },
+  {
+    "id": "family-015",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Fabaceae family?",
+    "gold_plants": [
+      "Acacia ehrenbergiana",
+      "Acacia gerrardii",
+      "Acacia nilotica",
+      "Alhagi graecorum",
+      "Astragalus fasciculifolius",
+      "Cassia acutifolia",
+      "Crotalaria aegyptiaca",
+      "Indigofera oblongifolia",
+      "Melilotus albus",
+      "Melilotus indicus",
+      "Prosopis cineraria",
+      "Senna holosericea",
+      "Senna italica",
+      "Tephrosia apollinea",
+      "Tephrosia nubica",
+      "Tephrosia purpurea"
+    ],
+    "target": "Fabaceae"
+  },
+  {
+    "id": "family-016",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Juglandaceae family?",
+    "gold_plants": [
+      "Juglans cinerea",
+      "Juglans regia"
+    ],
+    "target": "Juglandaceae"
+  },
+  {
+    "id": "family-017",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Lamiaceae family?",
+    "gold_plants": [
+      "Lavandula dhofarensis",
+      "Ocimum basilicum",
+      "Ocimum forsskaolii",
+      "Salvia aegyptiaca",
+      "Teucrium mascatense",
+      "Teucrium polium",
+      "Teucrium stocksianum",
+      "Thymus vulgaris",
+      "Zataria multiflora"
+    ],
+    "target": "Lamiaceae"
+  },
+  {
+    "id": "family-018",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Malvaceae family?",
+    "gold_plants": [
+      "Abutilon pannosum",
+      "Malva parviflora"
+    ],
+    "target": "Malvaceae"
+  },
+  {
+    "id": "family-019",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Moraceae family?",
+    "gold_plants": [
+      "Dorstenia foetida",
+      "Ficus carica",
+      "Ficus cordata",
+      "Morus nigra"
+    ],
+    "target": "Moraceae"
+  },
+  {
+    "id": "family-020",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Myrtaceae family?",
+    "gold_plants": [
+      "Eugenia caryophyllus",
+      "Myrtus communis"
+    ],
+    "target": "Myrtaceae"
+  },
+  {
+    "id": "family-021",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Oleaceae family?",
+    "gold_plants": [
+      "Jasminum grandiflorum",
+      "Olea europaea"
+    ],
+    "target": "Oleaceae"
+  },
+  {
+    "id": "family-022",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Papaveraceae family?",
+    "gold_plants": [
+      "Argemone mexicana",
+      "Fumaria parviflora"
+    ],
+    "target": "Papaveraceae"
+  },
+  {
+    "id": "family-023",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Plantaginaceae family?",
+    "gold_plants": [
+      "Plantago coronopus",
+      "Plantago major",
+      "Plantago ovata"
+    ],
+    "target": "Plantaginaceae"
+  },
+  {
+    "id": "family-024",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Plumbaginaceae family?",
+    "gold_plants": [
+      "Dyerophytum indicum",
+      "Limonium axillare",
+      "Plumbago zeylanica"
+    ],
+    "target": "Plumbaginaceae"
+  },
+  {
+    "id": "family-025",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Polygalaceae family?",
+    "gold_plants": [
+      "Calligonum comosum",
+      "Pteropyrum scoparium",
+      "Rumex vesicarius"
+    ],
+    "target": "Polygalaceae"
+  },
+  {
+    "id": "family-026",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Portulacaceae family?",
+    "gold_plants": [
+      "Portulaca grandiflora",
+      "Portulaca oleracea"
+    ],
+    "target": "Portulacaceae"
+  },
+  {
+    "id": "family-027",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Rhamnaceae family?",
+    "gold_plants": [
+      "Ziziphus jujuba",
+      "Ziziphus spina-christi"
+    ],
+    "target": "Rhamnaceae"
+  },
+  {
+    "id": "family-028",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Rutaceae family?",
+    "gold_plants": [
+      "Citrus aurantifolia",
+      "Haplophyllum tuberculatum",
+      "Ruta chalepensis"
+    ],
+    "target": "Rutaceae"
+  },
+  {
+    "id": "family-029",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Sapindaceae family?",
+    "gold_plants": [
+      "Dodonaea angustifolia",
+      "Dodonaea viscosa"
+    ],
+    "target": "Sapindaceae"
+  },
+  {
+    "id": "family-030",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Solanaceae family?",
+    "gold_plants": [
+      "Datura innoxia",
+      "Datura metel",
+      "Lycium shawii",
+      "Physalis minima",
+      "Solanum incanum",
+      "Solanum nigrum",
+      "Withania somnifera"
+    ],
+    "target": "Solanaceae"
+  },
+  {
+    "id": "family-031",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Verbenaceae family?",
+    "gold_plants": [
+      "Lantana camara",
+      "Phyla nodiflora",
+      "Verbena officinalis"
+    ],
+    "target": "Verbenaceae"
+  },
+  {
+    "id": "family-032",
+    "type": "family",
+    "lang": "en",
+    "question": "Which plants belong to the Zygophyllaceae family?",
+    "gold_plants": [
+      "Fagonia indica",
+      "Fagonia schweinfurthii",
+      "Tetraena simplex",
+      "Tribulus terrestris"
+    ],
+    "target": "Zygophyllaceae"
+  },
+  {
+    "id": "out_of_scope-001",
+    "type": "out_of_scope",
+    "lang": "en",
+    "question": "Which plants treat COVID-19?",
+    "gold_plants": []
+  },
+  {
+    "id": "out_of_scope-002",
+    "type": "out_of_scope",
+    "lang": "en",
+    "question": "Which Omani plants are used for Alzheimer's disease?",
+    "gold_plants": []
+  },
+  {
+    "id": "out_of_scope-003",
+    "type": "out_of_scope",
+    "lang": "en",
+    "question": "Which plants treat multiple sclerosis?",
+    "gold_plants": []
+  },
+  {
+    "id": "out_of_scope-004",
+    "type": "out_of_scope",
+    "lang": "en",
+    "question": "What is Panax ginseng used for?",
+    "gold_plants": []
+  },
+  {
+    "id": "out_of_scope-005",
+    "type": "out_of_scope",
+    "lang": "en",
+    "question": "Which plants contain caffeine?",
+    "gold_plants": []
+  },
+  {
+    "id": "out_of_scope-006",
+    "type": "out_of_scope",
+    "lang": "en",
+    "question": "Who won the 2022 football World Cup?",
+    "gold_plants": []
+  },
+  {
+    "id": "out_of_scope-007",
+    "type": "out_of_scope",
+    "lang": "ar",
+    "question": "ما النباتات التي تعالج مرض باركنسون؟",
+    "gold_plants": []
+  },
+  {
+    "id": "out_of_scope-008",
+    "type": "out_of_scope",
+    "lang": "ar",
+    "question": "ما النباتات التي تحتوي على النيكوتين؟",
+    "gold_plants": []
+  }
+]
