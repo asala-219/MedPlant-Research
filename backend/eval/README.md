@@ -11,7 +11,7 @@ From `backend/`:
 ```bash
 python eval/build_gold.py                      # regenerate gold_questions.json after the dataset changes
 python eval/run_eval.py                        # retrieval only, local, no API key
-python eval/run_eval.py --answers https://medplant-1dyl.onrender.com   # + answer checks via a deployed backend
+python eval/run_eval.py --answers https://medplant-api-88mn.onrender.com   # + answer checks via a deployed backend
 python eval/run_eval.py --answers local        # + answer checks locally (needs GEMINI_API_KEY)
 ```
 

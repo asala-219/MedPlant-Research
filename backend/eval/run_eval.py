@@ -22,7 +22,7 @@ Answers (needs a running backend, or GEMINI_API_KEY for --answers local)
 
 Usage
   python eval/run_eval.py                                  # retrieval only
-  python eval/run_eval.py --answers https://medplant-1dyl.onrender.com
+  python eval/run_eval.py --answers https://medplant-api-88mn.onrender.com
   python eval/run_eval.py --answers local                  # uses GEMINI_API_KEY
 Results go to eval/results/<timestamp>/ (results.json + report.md).
 """
