@@ -204,12 +204,12 @@ def list_plants(
         })
 
     # total count
-    count_sql = (
-        "SELECT COUNT(DISTINCT p.scientific_name) FROM plants p "
-        "WHERE p.scientific_name IS NOT NULL AND TRIM(p.scientific_name) != ''"
-    )
+    # JOINs must come before WHERE, or any search/condition/compound filter
+    # produces invalid SQL and a 500.
+    count_sql = "SELECT COUNT(DISTINCT p.scientific_name) FROM plants p"
     if joins:
         count_sql += " " + " ".join(joins)
+    count_sql += " WHERE p.scientific_name IS NOT NULL AND TRIM(p.scientific_name) != ''"
     if wheres:
         count_sql += " AND " + " AND ".join(wheres)
     cur.execute(count_sql, params[:-2])
